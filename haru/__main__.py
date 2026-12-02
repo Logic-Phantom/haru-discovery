@@ -59,6 +59,8 @@ def main() -> int:
     x = sp.add_parser("history"); x.add_argument("-n", type=int, default=10)
     x = sp.add_parser("dup"); x.add_argument("text")
     x = sp.add_parser("setup-auth"); x.add_argument("--repo", default="Logic-Phantom/haru-discovery")
+    x = sp.add_parser("batch"); x.add_argument("--start", required=True); x.add_argument("--days", type=int, default=7)
+    x = sp.add_parser("mark"); x.add_argument("date"); x.add_argument("status", choices=["SCHEDULED", "PUBLISHED", "PREPARED"])
     sp.add_parser("verify"); sp.add_parser("auth"); sp.add_parser("stock")
     a = ap.parse_args()
     day = date.fromisoformat(a.date) if getattr(a, "date", None) else None
@@ -80,6 +82,10 @@ def main() -> int:
             if a.cmd == "video":
                 print(video.build(sorted(out.glob("card_*.jpg")), out / "reel.mp4"))
             print("결과:", out)
+        elif a.cmd == "batch":
+            print(len(pipeline.batch(date.fromisoformat(a.start), a.days)), "일 치를 만들었습니다 → output/날짜")
+        elif a.cmd == "mark":
+            pipeline.mark(date.fromisoformat(a.date), a.status)
         elif a.cmd == "pick":
             pub, d0 = [], now().date()
             for i in range(a.days):

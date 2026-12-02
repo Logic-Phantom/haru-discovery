@@ -230,3 +230,10 @@ def test_dispatch_script():
     assert dd.run("a/b", runner=f, now=now) == (0, "already_running")
     f, c = runner([], [])
     assert dd.run("a/b", runner=f, now=now) == (0, "dispatched") and "daily-facebook.yml/dispatches" in " ".join(c[-1])
+
+
+def test_scheduled_day_is_not_published_again(live):
+    st = core.State()
+    st.put({"date": core.now().date().isoformat(), "status": "SCHEDULED", "category": "life", "topic_id": "x", "title": "x"})
+    g = Graph()
+    assert live(g)["skipped"] and g.feed == 0 and len(st.published()) == 1

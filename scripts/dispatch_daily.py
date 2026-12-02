@@ -41,7 +41,7 @@ def run(repo: str, workflow: str = "daily-facebook.yml", ref: str = "main", runn
     if code == 0:
         try:
             st = json.loads(out)
-            if any(i.get("date") == today and i.get("status") in ("PUBLISHED", "UNCERTAIN") for i in st):
+            if any(i.get("date") == today and i.get("status") in ("PUBLISHED", "UNCERTAIN", "SCHEDULED", "PREPARED") for i in st):
                 return 0, "already_published"
         except (ValueError, AttributeError, TypeError):
             pass

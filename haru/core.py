@@ -66,4 +66,4 @@ class State:
         tmp.replace(self.file)
 
     def published(self) -> list[dict]:
-        return [i for i in self.items if i["status"] == "PUBLISHED"]
+        return [i for i in self.items if i["status"] in ("PUBLISHED", "SCHEDULED", "PREPARED")]

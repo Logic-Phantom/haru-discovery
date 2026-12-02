@@ -68,7 +68,7 @@ def run(live: bool, ignore_window: bool = False, day: date | None = None, only: 
     t0, state = time.time(), State()
     today = day or now().date()
     prev = state.today(today)
-    if prev and prev["status"] in ("PUBLISHED", "UNCERTAIN") and live:
+    if prev and prev["status"] in ("PUBLISHED", "UNCERTAIN", "SCHEDULED", "PREPARED") and live:
         log(f"오늘은 이미 {prev['status']} → 건너뜀")
         return {**prev, "skipped": True}
     page = None
@@ -141,6 +141,33 @@ def run(live: bool, ignore_window: bool = False, day: date | None = None, only: 
     state.put(rec)
     push_state(f"{rec['status'].lower()} {today}")
     return rec
+
+
+def batch(start: date, days: int) -> list[dict]:
+    """개인 프로필 예약용: 여러 날 치를 미리 만들고 PREPARED 로 기록한다. 이미 있는 날은 건너뛴다."""
+    out = []
+    for i in range(days):
+        d, state = start + timedelta(days=i), State()
+        if state.today(d):
+            log(f"{d} 이미 있음 → 건너뜀")
+            continue
+        try:
+            rec = {**run(False, day=d), "status": "PREPARED", "post_format": "profile_schedule"}
+        except Hold as e:
+            log(f"{d} 만들지 못함: {e}")
+            continue
+        State().put(rec)
+        out.append(rec)
+        log(f"{d} {rec['title']}")
+    return out
+
+
+def mark(d: date, status: str) -> None:
+    state = State()
+    rec = state.today(d)
+    if not rec:
+        raise Hold(f"{d} 기록 없음")
+    state.put({**rec, "status": status, "marked_at": now().isoformat(timespec="seconds")})
 
 
 def summary(r: dict) -> str:
