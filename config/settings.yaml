@@ -1,0 +1,16 @@
+brand: {name: "하루발견", marker_tag: "#하루발견"}
+categories: {life: "한장생활", work: "직장인 생존 매뉴얼", data: "오늘의 데이터", dog: "강아지 행동연구소", world: "세계의 작은 생활문화"}
+schedule: {publish_at: "07:00", publish_until: "23:00", max_wait_min: 40}
+selection: {window_days: 30, topic_cooldown_days: 60, history_keep_days: 120, max_attempts: 4}
+quality: {max_repairs: 2, min_font_px: 28, body_min: 250, body_max: 1100, title_max: 40, similar_cover_bits: 6}
+gemini: {enabled: true, model: "gemini-2.5-flash", max_calls: 2}
+facebook: {version: "v26.0"}
+reel: {enabled: false, weekdays: [5]}   # 카드뉴스 검증 뒤 true. 0=월 … 5=토. 그날은 카드 대신 Reel 1개
+sources: {recheck_grace_days: 180, verified_on: "2026-12-02"}
+whitelist: [fsis.usda.gov, cdc.gov, epa.gov, consumer.ftc.gov, support.microsoft.com, learn.microsoft.com, digital.gov, man7.org, git-scm.com, rspca.org.uk, fda.gov, aspca.org, ich.unesco.org, worldbank.org, go.kr]
+ctas:
+  - "나중에 다시 보려면 저장해 두세요."
+  - "필요한 사람이 떠올랐다면 공유해 주세요."
+  - "여러분의 경험은 어땠나요?"
+  - "가족 대화방에 보내 두면 좋아요."
+  - "새로 알게 된 것이 있었나요?"

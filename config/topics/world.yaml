@@ -1,0 +1,119 @@
+- id: world_sauna
+  icons: [flame, house, users]
+  title: "인구 550만 나라에 사우나가 330만 개"
+  hook: "사우나가 330만 개인\n나라가 있습니다"
+  sub: "핀란드 사람들의 일상 속 사우나"
+  intro: "사우나가 집 안의 당연한 공간인 나라가 있다는 것, 알고 있었나요?"
+  why: "유네스코 자료에 따르면 인구 약 550만 명인 핀란드에 사우나 330만 개가 있습니다. 2020년 인류무형문화유산에 올랐습니다."
+  points:
+    - {h: "씻는 곳 그 이상", t: "몸과 마음을 가다듬는 시간으로 여깁니다."}
+    - {h: "뢰윌뤼(löyly)", t: "달군 돌에 물을 뿌릴 때 오르는 증기입니다."}
+    - {h: "방식은 여러 가지", t: "전기·장작·연기·적외선 사우나가 있습니다."}
+    - {h: "다시 생기는 공공 사우나", t: "도시에서 거의 사라졌다가 최근 새로 지어집니다."}
+  caution: ["모든 핀란드 사람의 습관이 같다는 뜻은 아닙니다", "수치는 유네스코 등재 설명을 따랐습니다", "사우나 방식 사이에 우열은 없다고 설명합니다"]
+  action: "핀란드를 여행한다면 동네 공공 사우나를 일정에 넣어 보세요."
+  summary: ["550만 명에 사우나 330만 개", "핵심은 증기 뢰윌뤼", "2020년 무형문화유산"]
+  tags: ["핀란드", "세계문화", "사우나"]
+  sources: [{title: "유네스코 인류무형문화유산: 핀란드 사우나", url: "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596", quotes: ["With 3.3 million saunas in a country of 5.5 million inhabitants", "casting water onto a stack of heated stones"]}]
+- id: world_washoku
+  icons: [soup, fish, leaf]
+  title: "일본 새해 음식에는 뜻이 담겨 있습니다"
+  hook: "일본 새해 밥상,\n재료마다 뜻이 있다"
+  sub: "2013년 유네스코에 오른 와쇼쿠"
+  intro: "새해 음식 하나하나에 의미를 담는 나라가 우리만은 아닙니다."
+  why: "와쇼쿠는 음식을 만들고 나누는 기술과 전통입니다. 특히 새해 풍습에서 잘 드러납니다."
+  points:
+    - {h: "떡을 치며 준비", t: "새해의 신을 맞이하려고 여러 준비를 합니다."}
+    - {h: "뜻을 담은 재료", t: "신선한 재료마다 상징적인 의미가 있습니다."}
+    - {h: "특별한 그릇에 함께", t: "가족이나 마을이 나눠 먹습니다."}
+    - {h: "집밥에서 이어지는 맛", t: "간 맞추는 법을 식사 자리에서 배웁니다."}
+  caution: ["지역과 가정마다 음식이 다릅니다", "와쇼쿠는 특정 요리 하나의 이름이 아닙니다", "모든 일본 가정이 똑같이 지내는 것은 아닙니다"]
+  action: "올해 설에는 우리 집 음식의 의미도 어른들께 물어보세요."
+  summary: ["와쇼쿠 = 요리법 + 전통", "새해 풍습에서 잘 드러남", "집밥으로 이어지는 지식"]
+  tags: ["일본문화", "세계음식", "새해음식"]
+  sources: [{title: "유네스코 인류무형문화유산: 와쇼쿠", url: "https://ich.unesco.org/en/RL/washoku-traditional-dietary-cultures-of-the-japanese-notably-for-the-celebration-of-new-year-00869", quotes: ["pounding rice cakes", "each of which has a symbolic meaning", "passed down in the home at shared mealtimes"]}]
+- id: world_baguette
+  icons: [croissant, store, scissors]
+  title: "바게트 칼집은 제빵사의 서명입니다"
+  hook: "바게트의 칼집은\n장식이 아닙니다"
+  sub: "재료 네 가지로 만드는 프랑스 빵"
+  intro: "바게트 위의 비스듬한 칼집, 왜 있는지 생각해 본 적 있나요?"
+  why: "유네스코는 바게트 반죽에 낸 칼집을 제빵사의 서명이라고 소개합니다."
+  points:
+    - {h: "재료는 네 가지", t: "밀가루·물·소금·발효종(또는 이스트)입니다."}
+    - {h: "하루 종일 조금씩", t: "적은 양을 여러 번 굽습니다."}
+    - {h: "날씨도 재료", t: "온도와 습도에 따라 결과가 달라집니다."}
+    - {h: "길이에 맞춘 진열대", t: "긴 모양 때문에 전용 진열대를 씁니다."}
+  caution: ["공장에서 만드는 빵과는 과정이 다를 수 있습니다", "모든 프랑스 사람이 매일 사는 것은 아닙니다", "등재 대상은 빵이 아니라 기술과 문화입니다"]
+  action: "바게트를 사면 칼집의 개수와 방향을 한번 살펴보세요."
+  summary: ["칼집은 제빵사의 서명", "재료는 단 네 가지", "2022년 무형문화유산"]
+  tags: ["프랑스", "바게트", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 바게트", url: "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883", quotes: ["the baker’s signature", "only four ingredients", "baked throughout the day in small batches"]}]
+- id: world_coffee
+  icons: [coffee, message-circle, sparkles]
+  title: "커피를 다 마신 뒤가 시작인 튀르키예 커피"
+  hook: "다 마신 커피잔으로\n점을 본다고?"
+  sub: "튀르키예의 작은 커피잔 이야기"
+  intro: "커피를 다 마시면 바로 잔을 치우시나요?"
+  why: "튀르키예 커피에서는 잔에 남은 가루로 운세를 이야기하기도 합니다. 2013년 유네스코에 올랐습니다."
+  points:
+    - {h: "아주 곱게 갈기", t: "갓 볶은 원두를 고운 가루로 만듭니다."}
+    - {h: "찬물부터 천천히", t: "가루·찬물·설탕을 넣고 거품이 나게 끓입니다."}
+    - {h: "물 한 잔과 함께", t: "작은 잔에 담아 물을 곁들입니다."}
+    - {h: "약혼식에서도", t: "중요한 자리에 커피가 함께합니다."}
+  caution: ["점은 재미와 대화의 문화입니다", "설탕 양은 취향에 따라 다릅니다", "지역과 가정마다 방식이 다를 수 있습니다"]
+  action: "친구와 커피를 마실 때 휴대폰을 내려놓고 10분만 이야기해 보세요."
+  summary: ["고운 가루를 천천히 끓이기", "작은 잔 + 물 한 잔", "환대와 우정의 상징"]
+  tags: ["튀르키예", "커피문화", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 튀르키예 커피", url: "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645", quotes: ["accompanied by a glass of water", "often used to tell a person’s fortune", "engagement ceremonies"]}]
+- id: world_hawker
+  icons: [utensils, users, store]
+  title: "싱가포르의 동네 식당, 호커센터"
+  hook: "동네 사람 모두의\n식당이 있는 도시"
+  sub: "싱가포르 호커센터의 하루"
+  intro: "아침도 점심도 저녁도 같은 곳에서 이웃과 먹는 도시가 있습니다."
+  why: "호커센터는 여러 배경의 사람들이 모이는 공동 식당입니다. 2020년 유네스코에 올랐습니다."
+  points:
+    - {h: "길거리 음식에서 시작", t: "노점 문화가 식당 단지로 이어졌습니다."}
+    - {h: "섞이며 바뀐 요리", t: "중국·말레이·인도 문화 등이 어우러집니다."}
+    - {h: "한 가지를 오래", t: "한 메뉴를 여러 해 다듬는 사람이 많습니다."}
+    - {h: "밥만 먹는 곳은 아님", t: "체스를 두거나 공연이 열리기도 합니다."}
+  caution: ["싱가포르의 모든 식당이 호커센터는 아닙니다", "센터마다 음식과 분위기가 다릅니다", "오래된 가게 일부는 1960년대에 시작했습니다"]
+  action: "싱가포르에 간다면 관광지보다 주택가 호커센터를 찾아보세요."
+  summary: ["이웃이 모이는 공동 식당", "여러 문화가 섞인 음식", "2020년 무형문화유산"]
+  tags: ["싱가포르", "호커센터", "세계음식"]
+  sources: [{title: "유네스코 인류무형문화유산: 싱가포르 호커 문화", url: "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568", quotes: ["community dining rooms", "Evolved from street food culture", "chess-playing"]}]
+- id: world_pizza
+  icons: [pizza, flame, graduation-cap]
+  title: "나폴리 피자는 공연처럼 만들어집니다"
+  hook: "피자 만드는 일이\n문화유산이라고?"
+  sub: "나폴리 피자이올로의 네 단계"
+  intro: "피자 반죽을 돌리는 모습, 묘기라고만 생각했나요?"
+  why: "나폴리에서는 피자 장인을 피자이올로라고 부릅니다. 이들의 기술은 2017년 유네스코에 올랐습니다."
+  points:
+    - {h: "네 단계의 기술", t: "반죽 준비부터 화덕 굽기까지 이어집니다."}
+    - {h: "장작 화덕", t: "굽는 사람이 피자를 돌려 가며 굽습니다."}
+    - {h: "나폴리에 약 3,000명", t: "유네스코가 소개한 피자이올로 수입니다."}
+    - {h: "보테가에서 배우기", t: "젊은 견습생이 장인의 작업장에서 익힙니다."}
+  caution: ["이탈리아 전체가 아니라 나폴리에서 시작한 기술입니다", "3,000명은 등재 자료의 값으로 현재와 다를 수 있습니다", "등재된 것은 피자가 아니라 만드는 기술입니다"]
+  action: "화덕 피자집에 가면 굽는 자리 가까이 앉아 보세요."
+  summary: ["장인은 피자이올로", "네 단계 + 장작 화덕", "2017년 무형문화유산"]
+  tags: ["나폴리", "피자", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 나폴리 피자이올로", url: "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722", quotes: ["four different phases", "about 3,000 Pizzaiuoli", "wood-fired oven"]}]
+- id: world_lavash
+  icons: [wheat, flame, users]
+  title: "1분이면 굽는 빵, 아르메니아 라바시"
+  hook: "1분이면 구워져\n여섯 달 가는 빵"
+  sub: "아르메니아의 얇은 빵 라바시"
+  intro: "구운 빵을 몇 달 동안 두고 먹는 곳이 있습니다."
+  why: "라바시는 아르메니아 식탁에 빠지지 않는 얇은 빵입니다. 최대 여섯 달까지 보관하기도 합니다."
+  points:
+    - {h: "밀가루와 물", t: "반죽은 단순하지만 손이 많이 갑니다."}
+    - {h: "화덕 벽에 붙이기", t: "둥근 방석에 펴서 점토 화덕 벽에 붙입니다."}
+    - {h: "30초에서 1분", t: "짧은 시간에 구워 꺼냅니다."}
+    - {h: "결혼식에도", t: "신랑 신부 어깨에 얹어 풍요를 빕니다."}
+  caution: ["여섯 달은 전통 보관법 기준이니 집에서 그대로 따라 하지 않습니다", "이웃 나라에도 비슷한 얇은 빵이 있습니다", "2014년에 유네스코 목록에 올랐습니다"]
+  action: "또띠아나 난을 먹을 때 라바시와 무엇이 다른지 비교해 보세요."
+  summary: ["점토 화덕 벽에 굽기", "30초~1분이면 완성", "여럿이 함께 만드는 빵"]
+  tags: ["아르메니아", "라바시", "세계음식"]
+  sources: [{title: "유네스코 인류무형문화유산: 라바시", url: "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985", quotes: ["thirty seconds to a minute", "preserved for up to six months", "placed on the shoulders of newlyweds"]}]

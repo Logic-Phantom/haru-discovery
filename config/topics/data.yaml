@@ -1,0 +1,15 @@
+# 세계은행(World Bank) 공개 API 지표. 수치는 매번 API에서 가져오며 여기에 적지 않는다.
+- {id: aging, code: SP.POP.65UP.TO.ZS, name: "65세 이상 인구 비율", unit: "%", d: 1, icon: users, mean: "전체 인구 가운데 65세 이상인 사람의 비율"}
+- {id: fertility, code: SP.DYN.TFRT.IN, name: "합계출산율", unit: "명", d: 2, icon: baby, mean: "여성 한 명이 평생 낳을 것으로 예상되는 평균 출생아 수"}
+- {id: lifeexp, code: SP.DYN.LE00.IN, name: "기대수명", unit: "세", d: 1, icon: heart, mean: "그해 태어난 아이가 살 것으로 예상되는 평균 나이"}
+- {id: child, code: SP.POP.0014.TO.ZS, name: "14세 이하 인구 비율", unit: "%", d: 1, icon: baby, mean: "전체 인구 가운데 0~14세의 비율"}
+- {id: urban, code: SP.URB.TOTL.IN.ZS, name: "도시 인구 비율", unit: "%", d: 1, icon: building-2, mean: "전체 인구 가운데 도시에 사는 사람의 비율"}
+- {id: internet, code: IT.NET.USER.ZS, name: "인터넷 이용률", unit: "%", d: 1, icon: wifi, mean: "최근 석 달 안에 인터넷을 쓴 사람의 비율"}
+- {id: mobile, code: IT.CEL.SETS.P2, name: "100명당 휴대전화 가입", unit: "건", d: 1, icon: smartphone, mean: "인구 100명당 이동전화 가입 건수"}
+- {id: density, code: EN.POP.DNST, name: "인구밀도", unit: "명/㎢", d: 0, icon: map, mean: "땅 1제곱킬로미터에 사는 평균 인구"}
+- {id: womenwork, code: SL.TLF.CACT.FE.ZS, name: "여성 경제활동 참가율", unit: "%", d: 1, icon: briefcase, mean: "15세 이상 여성 가운데 일하거나 일자리를 찾는 사람의 비율 (국제노동기구 추정)"}
+- {id: inflation, code: FP.CPI.TOTL.ZG, name: "소비자물가 상승률", unit: "%", d: 1, icon: shopping-cart, mean: "소비자가 사는 물건값이 1년 동안 변한 비율"}
+- {id: health, code: SH.XPD.CHEX.GD.ZS, name: "GDP 대비 의료비", unit: "%", d: 1, icon: hospital, mean: "나라 경제 규모(GDP)에 견준 의료 지출의 비율"}
+- {id: renew, code: EG.FEC.RNEW.ZS, name: "재생에너지 소비 비율", unit: "%", d: 1, icon: wind, mean: "최종 에너지 소비 가운데 재생에너지의 비율"}
+- {id: forest, code: AG.LND.FRST.ZS, name: "산림 면적 비율", unit: "%", d: 1, icon: trees, mean: "전체 땅 가운데 숲이 차지하는 비율"}
+- {id: unemp, code: SL.UEM.TOTL.ZS, name: "실업률", unit: "%", d: 1, icon: briefcase, mean: "일할 사람 가운데 일자리를 찾고 있는 사람의 비율 (국제노동기구 추정)"}

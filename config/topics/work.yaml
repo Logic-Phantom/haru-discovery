@@ -1,0 +1,100 @@
+- id: work_flashfill
+  icons: [table-2, wand-sparkles, keyboard]
+  title: "엑셀 이름 나누기, 함수 없이 Ctrl+E"
+  hook: "성과 이름 나누기,\n아직 손으로 하세요?"
+  sub: "엑셀 빠른 채우기 Ctrl+E"
+  intro: "명단 수백 줄을 복사해 붙이며 이름을 하나씩 나누고 있나요?"
+  why: "엑셀의 빠른 채우기는 입력한 예시에서 규칙을 찾아 나머지를 채워 줍니다."
+  points:
+    - {h: "예시 한 칸 입력", t: "원본 옆 칸에 원하는 결과를 직접 적습니다."}
+    - {h: "Enter로 다음 칸 이동", t: "같은 열 바로 아래 칸을 선택합니다."}
+    - {h: "Ctrl + E", t: "패턴을 읽어 아래 칸을 채웁니다."}
+    - {h: "나누기도 합치기도", t: "한 열을 나누거나 두 열을 합칠 때 모두 씁니다."}
+  caution: ["원본이 바뀌어도 결과는 자동으로 바뀌지 않으니 다시 실행합니다", "규칙이 불규칙하면 결과를 꼭 훑어봅니다", "Mac은 데이터 메뉴의 빠른 채우기를 확인합니다"]
+  action: "지금 쓰는 명단에서 한 칸만 입력하고 Ctrl+E를 눌러 보세요."
+  summary: ["예시 한 칸 → Ctrl+E", "나누기·합치기 모두 가능", "결과는 반드시 눈으로 확인"]
+  tags: ["엑셀", "업무꿀팁", "직장인"]
+  sources: [{title: "Microsoft 지원: 빠른 채우기", url: "https://support.microsoft.com/en-us/office/using-flash-fill-in-excel-3f9bcf1e-db93-4890-94a0-1578341f73f7", quotes: ["Flash Fill automatically fills your data when it senses a pattern", "press Ctrl+E"]}]
+- id: work_clipboard
+  icons: [clipboard-list, keyboard, pin]
+  title: "복사한 내용을 덮어썼다면 Win+V"
+  hook: "방금 복사한 것,\n사라지지 않았습니다"
+  sub: "윈도우 클립보드 기록 Win+V"
+  intro: "복사해 둔 문장을 다른 복사로 덮어써서 다시 찾아 헤맨 적 있나요?"
+  why: "윈도우에는 여러 개의 복사 내용을 모아 두는 클립보드 기록이 있습니다. 처음 한 번 켜 주면 됩니다."
+  points:
+    - {h: "Win + V 누르기", t: "처음이라면 켜기 버튼을 누릅니다."}
+    - {h: "목록에서 골라 붙이기", t: "예전에 복사한 항목을 다시 쓸 수 있습니다."}
+    - {h: "자주 쓰면 고정", t: "고정한 항목은 재시작해도 남습니다."}
+    - {h: "한 번에 지우기", t: "기록 창의 모두 지우기를 씁니다."}
+  caution: ["고정하지 않은 기록은 재시작하면 사라집니다", "항목 하나의 크기 제한은 4MB입니다", "비밀번호를 복사했다면 바로 지웁니다"]
+  action: "Win+V를 눌러 켜고, 자주 쓰는 메일 문구 하나를 고정해 보세요."
+  summary: ["Win+V로 기록 열기", "자주 쓰는 문구는 고정", "민감한 내용은 즉시 삭제"]
+  tags: ["윈도우단축키", "업무효율", "직장인"]
+  sources: [{title: "Microsoft 지원: 클립보드 사용", url: "https://support.microsoft.com/en-us/windows/using-the-clipboard-30375039-ce71-9fe4-5b30-21b7aab6b13f", quotes: ["select Windows logo key + V", "cleared each time you restart your PC, except for the items you’ve pinned", "4 MB per item"]}]
+- id: work_plain
+  icons: [file-text, users, pen-line]
+  title: "읽히는 보고서는 첫 문장이 다릅니다"
+  hook: "보고서를 다시 써 오라는\n말을 듣는다면"
+  sub: "미국 정부 글쓰기 원칙에서 배우기"
+  intro: "열심히 쓴 보고서인데 그래서 결론이 뭐냐는 말을 들은 적 있나요?"
+  why: "쉬운 글의 첫 번째 규칙은 읽는 사람에게 맞춰 쓰는 것입니다. 수준을 낮추라는 뜻은 아닙니다."
+  points:
+    - {h: "핵심 문장으로 시작", t: "첫 문장이 글 전체의 순서를 잡아 줍니다."}
+    - {h: "긴 문서는 요약부터", t: "맨 앞에서 결론을 먼저 알려 줍니다."}
+    - {h: "주어가 행동하는 문장", t: "누가 무엇을 하는지 드러내면 명확합니다."}
+    - {h: "읽을 사람의 지식 고려", t: "상대가 아는 말과 모르는 말을 구분합니다."}
+  caution: ["화려한 표현은 업무 문서에 거의 필요하지 않습니다", "쉽게 쓰기와 내용 빼기는 다릅니다", "보내기 전 다른 사람에게 읽혀 봅니다"]
+  action: "오늘 보낼 메일의 첫 줄을 요청사항 한 문장으로 바꿔 보세요."
+  summary: ["독자부터 정하기", "첫 문장에 핵심", "긴 글은 요약 먼저"]
+  tags: ["보고서작성", "업무글쓰기", "직장인"]
+  sources: [{title: "미국 정부 Digital.gov 쉬운 글쓰기 안내", url: "https://digital.gov/guides/plain-language/principles", quotes: ["write for your audience", "Have a topic sentence", "Summarize lengthy documents up-front", "Use the active voice"]}]
+- id: work_df
+  icons: [server, hard-drive, terminal]
+  title: "서버가 멈췄다면 디스크부터: df 명령어"
+  hook: "서버 장애 신고,\n디스크는 보셨나요?"
+  sub: "리눅스 df로 하는 1분 점검"
+  intro: "갑자기 서비스가 저장을 못 할 때, 로그부터 뒤지고 있나요?"
+  why: "디스크 여유 공간이 없으면 로그와 파일을 쓰지 못해 여러 오류로 나타날 수 있습니다."
+  points:
+    - {h: "df -h", t: "사람이 읽기 쉬운 단위로 사용량을 봅니다."}
+    - {h: "df -i", t: "용량 대신 아이노드 사용량을 봅니다."}
+    - {h: "df -h /var", t: "그 경로가 속한 파일시스템만 봅니다."}
+  caution: ["용량이 남아도 아이노드가 다 차면 파일을 못 만들 수 있습니다", "df는 조회만 합니다. 삭제는 확인 후 따로 합니다", "GNU df 기준이며 다른 운영체제는 옵션이 다를 수 있습니다"]
+  action: "개발 서버에서 df -h와 df -i를 차례로 실행해 비교해 보세요."
+  summary: ["용량은 df -h", "파일 개수 한도는 df -i", "경로를 붙이면 그곳만"]
+  tags: ["리눅스", "서버점검", "개발자"]
+  sources: [{title: "Linux man-pages: df(1)", url: "https://man7.org/linux/man-pages/man1/df.1.html", quotes: ["list inode information instead of block usage", "print sizes in powers of 1024"]}]
+- id: work_filename
+  icons: [folder-open, file-type, search]
+  title: "파일 이름 규칙, 이것만은 피하세요"
+  hook: "최종_진짜최종.pptx\n그만 만들고 싶다면"
+  sub: "윈도우가 정한 이름 규칙 확인하기"
+  intro: "파일 이름에 어떤 문자를 쓰면 안 되는지 헷갈린 적 있나요?"
+  why: "윈도우에는 파일 이름에 쓸 수 없는 문자와 이름이 정해져 있습니다. 공유하거나 옮길 때 문제가 되기도 합니다."
+  points:
+    - {h: "기호는 피하기", t: "물음표·별표·따옴표·콜론 등은 쓸 수 없습니다."}
+    - {h: "마침표나 공백으로 끝내지 않기", t: "일부 프로그램에서 열리지 않을 수 있습니다."}
+    - {h: "대소문자만 다르게 하지 않기", t: "기본 설정에서는 같은 이름으로 봅니다."}
+    - {h: "날짜_주제_버전", t: "예: 20260105_주간보고_v2 (권장 예시)"}
+  caution: ["CON, PRN, AUX, NUL 같은 이름은 예약되어 있습니다", "날짜_주제_버전은 규칙이 아니라 실무 예시입니다", "팀에서 쓰는 규칙이 있다면 그것이 우선입니다"]
+  action: "바탕화면 파일 세 개만 날짜_주제_버전으로 바꿔 보세요."
+  summary: ["금지 기호 피하기", "끝에 공백·마침표 금지", "날짜_주제_버전으로 통일"]
+  tags: ["파일정리", "업무효율", "직장인"]
+  sources: [{title: "Microsoft Learn: 파일 이름 규칙", url: "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file", quotes: ["Do not assume case sensitivity", "Do not end a file or directory name with a space or a period", "CON, PRN, AUX, NUL"]}]
+- id: work_gitrestore
+  icons: [git-branch, undo-2, terminal]
+  title: "커밋 전 실수, git restore로 되돌리기"
+  hook: "잘못 고친 파일,\n어디까지 되돌릴까?"
+  sub: "Git 2.23 이상 git restore"
+  intro: "파일을 잘못 고쳤거나 엉뚱한 파일을 스테이징한 적 있나요?"
+  why: "git restore는 작업 폴더의 파일과 스테이징 상태를 나눠서 되돌릴 수 있습니다."
+  points:
+    - {h: "git restore 파일명", t: "저장하지 않은 수정을 되돌립니다."}
+    - {h: "git restore --staged 파일명", t: "스테이징만 취소하고 수정 내용은 남깁니다."}
+    - {h: "git diff 먼저 보기", t: "무엇이 사라질지 확인한 뒤 실행합니다."}
+  caution: ["첫 번째 명령으로 버린 수정은 되찾기 어렵습니다", "아직 추적하지 않는 새 파일에는 쓸 수 없습니다", "이미 푸시한 커밋을 되돌리는 명령이 아닙니다"]
+  action: "연습용 저장소에서 --staged를 붙였을 때와 안 붙였을 때를 비교해 보세요."
+  summary: ["수정 취소: git restore", "스테이징 취소: --staged", "실행 전 git diff"]
+  tags: ["Git", "개발자", "업무팁"]
+  sources: [{title: "Git 공식 문서: git-restore", url: "https://git-scm.com/docs/git-restore", quotes: ["--staged", "Restore working tree files"]}]

@@ -1,0 +1,101 @@
+- id: life_food_2h
+  icons: [refrigerator, thermometer, clock]
+  title: "식탁 위 음식, 2시간 안에 냉장고로"
+  hook: "남은 음식, 몇 시간까지\n괜찮을까?"
+  sub: "실온에 두는 시간에도 기준이 있습니다"
+  intro: "저녁을 먹고 남은 반찬, 나중에 치우려고 식탁에 그대로 둔 적 있나요?"
+  why: "세균은 약 4~60℃에서 가장 빠르게 늘어납니다. 이 구간에서는 20분 만에 두 배가 될 수 있습니다."
+  points:
+    - {h: "실온 보관은 2시간까지", t: "조리된 음식은 2시간 안에 냉장 보관합니다."}
+    - {h: "더운 날은 1시간", t: "기온이 약 32℃를 넘으면 1시간 안에 넣습니다."}
+    - {h: "얕은 그릇에 나눠 담기", t: "얕게 담아야 속까지 빨리 식습니다."}
+    - {h: "다시 데울 땐 74℃", t: "속까지 김이 날 만큼 충분히 데웁니다."}
+  caution: ["한 번 익힌 음식도 다시 세균이 들어갈 수 있습니다", "냄새가 괜찮다고 안전한 것은 아닙니다", "섭씨 값은 원문 화씨를 어림한 값입니다"]
+  action: "오늘 저녁 설거지 전에 남은 음식부터 얕은 통에 나눠 담아 보세요."
+  summary: ["보통 2시간, 더운 날 1시간", "얕은 그릇에 나눠 냉장", "데울 땐 속까지 74℃"]
+  tags: ["식품보관", "생활정보", "냉장고정리"]
+  sources: [{title: "미국 농무부 식품안전검사국(FSIS)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f", quotes: ["Never leave food out of refrigeration over 2 hours", "doubling in number in as little as 20 minutes", "internal temperature of 165 °F"]}]
+- id: life_handwash
+  icons: [droplets, hand, timer]
+  title: "손 씻기, 20초를 채우는 다섯 단계"
+  hook: "손 씻을 때\n20초, 세어 보셨나요?"
+  sub: "빠뜨리기 쉬운 부위까지 한 번에"
+  intro: "물만 묻히고 나온 손, 정말 씻었다고 할 수 있을까요?"
+  why: "씻지 않은 손으로 눈·코·입을 만지거나 음식을 준비하면 세균이 옮겨 갈 수 있습니다."
+  points:
+    - {h: "적시고 비누 묻히기", t: "흐르는 깨끗한 물이면 찬물도 괜찮습니다."}
+    - {h: "손등·손가락 사이·손톱 밑", t: "거품을 내며 구석까지 문지릅니다."}
+    - {h: "20초 이상 문지르기", t: "생일 축하 노래를 두 번 흥얼거리는 시간입니다."}
+    - {h: "헹구고 말리기", t: "깨끗한 수건이나 건조기로 말립니다."}
+  caution: ["요리 전과 후는 물론 도중에도 씻습니다", "반려동물 사료나 간식을 만진 뒤에도 씻습니다", "비누가 없으면 알코올 60% 이상 손 소독제를 씁니다"]
+  action: "오늘은 집에 들어오자마자 노래 두 번 길이만큼 손을 씻어 보세요."
+  summary: ["비누로 20초 이상", "손등·손가락 사이·손톱 밑까지", "소독제는 알코올 60% 이상"]
+  tags: ["손씻기", "생활습관", "건강생활"]
+  sources: [{title: "미국 질병통제예방센터(CDC)", url: "https://www.cdc.gov/clean-hands/about/index.html", quotes: ["Scrub your hands for at least 20 seconds", "at least 60% alcohol", "After handling pet food or pet treats"]}]
+- id: life_bleach
+  icons: [spray-can, triangle-alert, wind]
+  title: "락스와 세제, 섞으면 안 되는 이유"
+  hook: "락스에 세제를\n섞고 있다면"
+  sub: "더 깨끗해지기 전에 더 위험해집니다"
+  intro: "욕실 청소를 할 때 락스에 다른 세제를 조금 섞은 적 있나요?"
+  why: "락스를 다른 세제나 소독제와 섞으면 들이마시기 매우 위험한 기체가 나올 수 있습니다."
+  points:
+    - {h: "절대 섞지 않기", t: "다른 세제, 다른 소독제 모두 해당됩니다."}
+    - {h: "창문부터 열기", t: "실내에서 쓸 때는 환기가 먼저입니다."}
+    - {h: "먼저 닦고 소독하기", t: "보이는 때를 세제로 닦아 낸 다음 소독합니다."}
+    - {h: "제품 설명서대로", t: "희석 비율과 보호 장비를 라벨에서 확인합니다."}
+  caution: ["평소에는 비누와 물 청소로 대부분 충분합니다", "희석액은 매일 새로 만듭니다", "청소 뒤에는 손을 씻습니다"]
+  action: "지금 욕실 선반의 락스 라벨에서 주의사항을 한 번 읽어 보세요."
+  summary: ["락스는 단독으로만", "환기 먼저, 세척 다음 소독", "희석액은 그날 만든 것만"]
+  tags: ["청소팁", "생활안전", "욕실청소"]
+  sources: [{title: "미국 질병통제예방센터(CDC)", url: "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html", quotes: ["Never mix household bleach", "Make a new diluted bleach solution daily", "good ventilation"]}]
+- id: life_mold
+  icons: [house, droplet, sun]
+  title: "곰팡이, 닦기 전에 물기부터"
+  hook: "닦아도 또 생기는\n곰팡이의 진짜 원인"
+  sub: "핵심은 세제가 아니라 물기입니다"
+  intro: "벽지 곰팡이를 닦았는데 며칠 뒤 같은 자리에 또 올라온 적 있나요?"
+  why: "곰팡이는 물이나 습기가 없으면 자라지 못합니다. 습기를 그대로 두면 닦아도 다시 생길 수 있습니다."
+  points:
+    - {h: "원인부터 고치기", t: "누수나 결로처럼 물이 생기는 곳을 찾습니다."}
+    - {h: "48시간 안에 말리기", t: "젖은 곳은 24~48시간 안에 말리는 것이 중요합니다."}
+    - {h: "보이면 바로 청소", t: "곰팡이를 발견하면 빨리 닦아 냅니다."}
+  caution: ["곰팡이를 만지거나 들이마시면 알레르기 반응이 생길 수 있습니다", "공기 중 포자는 눈에 보이지 않습니다", "물 문제를 안 고치면 청소만으로는 부족합니다"]
+  action: "오늘 창틀과 싱크대 아래에 물기가 남아 있는지 손으로 확인해 보세요."
+  summary: ["곰팡이 관리 = 습기 관리", "젖으면 24~48시간 안에 건조", "물이 새는 원인부터 해결"]
+  tags: ["곰팡이", "집관리", "생활팁"]
+  sources: [{title: "미국 환경보호청(EPA)", url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home", quotes: ["The key to mold control is moisture control", "within 24-48 hours", "none of them will grow without water or moisture"]}]
+- id: life_phishing
+  icons: [mail-warning, shield-check, smartphone]
+  title: "결제 확인 문자, 누르기 전에 볼 것"
+  hook: "결제 오류 문자,\n누르기 전 4가지"
+  sub: "익숙한 이름이 더 위험할 수 있습니다"
+  intro: "은행이나 쇼핑몰 이름으로 온 문자, 링크부터 누르고 있지 않나요?"
+  why: "피싱은 아는 회사인 척 이야기를 꾸며 링크를 누르거나 첨부파일을 열게 만듭니다."
+  points:
+    - {h: "수상한 활동이 있었다?", t: "로그인 시도가 있었다며 겁을 주는 수법입니다."}
+    - {h: "결제 정보에 문제가 있다?", t: "링크로 정보를 고치라고 하면 의심합니다."}
+    - {h: "모르는 청구서", t: "기억에 없는 결제라면 첨부파일을 열지 않습니다."}
+    - {h: "공짜 쿠폰·환급", t: "받을 것이 있다며 클릭을 부추깁니다."}
+  caution: ["로고가 진짜 같아도 믿을 근거가 되지 않습니다", "확인은 앱이나 공식 번호로 직접 합니다", "다중 인증을 켜면 계정 보호에 도움이 됩니다"]
+  action: "자주 쓰는 계정 하나만 골라 오늘 다중 인증을 켜 보세요."
+  summary: ["링크 대신 공식 앱으로 확인", "겁주기·공짜는 일단 의심", "다중 인증과 자동 업데이트 켜기"]
+  tags: ["피싱예방", "스마트폰보안", "생활안전"]
+  sources: [{title: "미국 연방거래위원회(FTC)", url: "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams", quotes: ["trick you into clicking on a link or opening an attachment", "using multi-factor authentication", "some suspicious activity or log-in attempts"]}]
+- id: life_leak
+  icons: [droplets, gauge, wrench]
+  title: "새는 물, 집에서 2시간이면 확인합니다"
+  hook: "수도요금이 이상할 때\n계량기부터 보세요"
+  sub: "도구 없이 하는 누수 확인법"
+  intro: "물을 더 쓴 것 같지 않은데 수도요금이 오른 적 있나요?"
+  why: "집 안 누수는 소리 없이 계속될 수 있습니다. 변기 부품이나 수도꼭지처럼 흔한 곳에서 시작됩니다."
+  points:
+    - {h: "계량기 두 번 보기", t: "물을 안 쓰는 2시간 앞뒤로 숫자를 비교합니다."}
+    - {h: "숫자가 바뀌었다면", t: "어딘가 새고 있을 가능성이 높습니다."}
+    - {h: "변기 물통에 색소 몇 방울", t: "10분 뒤 변기 안에 색이 보이면 누수입니다."}
+    - {h: "수도꼭지 겉면 확인", t: "배관 이음새 바깥의 물기를 살펴봅니다."}
+  caution: ["색소 실험 뒤에는 얼룩이 남지 않게 바로 물을 내립니다", "확인하는 동안 정수기·세탁기도 쓰지 않습니다", "원인을 못 찾으면 전문가 점검을 받습니다"]
+  action: "외출 직전과 돌아온 직후에 계량기를 사진으로 찍어 비교해 보세요."
+  summary: ["2시간 계량기 비교", "변기 색소 10분 확인", "수도꼭지 이음새 살피기"]
+  tags: ["누수확인", "수도요금", "집관리"]
+  sources: [{title: "미국 환경보호청(EPA) WaterSense", url: "https://www.epa.gov/watersense/fix-leak-week", quotes: ["before and after a two-hour period when no water is being used", "If any color shows up in the bowl after 10 minutes"]}]
