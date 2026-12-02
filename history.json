@@ -44,7 +44,7 @@
  },
  {
   "date": "2026-12-04",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "world",
   "topic_id": "world_baguette",
   "title": "바게트 칼집은 제빵사의 서명입니다",
@@ -82,11 +82,12 @@
    "dog": 6,
    "world": 7
   },
-  "seconds": 4.1
+  "seconds": 4.1,
+  "marked_at": "2026-12-02T15:24:10+09:00"
  },
  {
   "date": "2026-12-05",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "dog",
   "topic_id": "dog_xylitol",
   "title": "무설탕 껌이 강아지에게 위험한 이유",
@@ -124,11 +125,12 @@
    "dog": 6,
    "world": 6
   },
-  "seconds": 3.0
+  "seconds": 3.0,
+  "marked_at": "2026-12-02T15:24:10+09:00"
  },
  {
   "date": "2026-12-06",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "data",
   "topic_id": "data_internet_asia",
   "title": "인터넷 이용률, 아시아 여섯 나라 비교",
@@ -164,11 +166,12 @@
    "dog": 5,
    "world": 6
   },
-  "seconds": 3.2
+  "seconds": 3.2,
+  "marked_at": "2026-12-02T15:24:10+09:00"
  },
  {
   "date": "2026-12-07",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "world",
   "topic_id": "world_hawker",
   "title": "싱가포르의 동네 식당, 호커센터",
@@ -206,11 +209,12 @@
    "dog": 5,
    "world": 6
   },
-  "seconds": 3.9
+  "seconds": 3.9,
+  "marked_at": "2026-12-02T15:24:11+09:00"
  },
  {
   "date": "2026-12-08",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "life",
   "topic_id": "life_phishing",
   "title": "결제 확인 문자, 누르기 전에 볼 것",
@@ -248,11 +252,12 @@
    "dog": 5,
    "world": 5
   },
-  "seconds": 3.5
+  "seconds": 3.5,
+  "marked_at": "2026-12-02T15:24:11+09:00"
  },
  {
   "date": "2026-12-09",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "work",
   "topic_id": "work_clipboard",
   "title": "복사한 내용을 덮어썼다면 Win+V",
@@ -290,7 +295,8 @@
    "dog": 5,
    "world": 5
   },
-  "seconds": 3.0
+  "seconds": 3.0,
+  "marked_at": "2026-12-02T15:24:11+09:00"
  },
  {
   "date": "2026-12-10",
