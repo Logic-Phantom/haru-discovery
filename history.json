@@ -1,0 +1,1206 @@
+[
+ {
+  "date": "2026-12-03",
+  "status": "SCHEDULED",
+  "category": "life",
+  "topic_id": "life_bleach",
+  "title": "락스와 세제, 섞으면 안 되는 이유",
+  "intro": "욕실 청소를 할 때 락스에 다른 세제를 조금 섞은 적 있나요?",
+  "content_hash": "48c168116dda4878",
+  "visual_style": "papercut",
+  "cover_hash": "90a0a011a8fafa86",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 질병통제예방센터(CDC)",
+    "source_url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html",
+    "source_domain": "www.cdc.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:27+09:00",
+    "verified_facts": [
+     "Never mix household bleach",
+     "Make a new diluted bleach solution daily",
+     "good ventilation"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 6,
+   "work": 6,
+   "data": 42,
+   "dog": 6,
+   "world": 7
+  },
+  "seconds": 4.3,
+  "marked_at": "2026-12-02T15:15:36+09:00"
+ },
+ {
+  "date": "2026-12-04",
+  "status": "PREPARED",
+  "category": "world",
+  "topic_id": "world_baguette",
+  "title": "바게트 칼집은 제빵사의 서명입니다",
+  "intro": "바게트 위의 비스듬한 칼집, 왜 있는지 생각해 본 적 있나요?",
+  "content_hash": "becaa31cd9431bb3",
+  "visual_style": "magazine",
+  "cover_hash": "70a0a072c8e8d891",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 바게트",
+    "source_url": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:31+09:00",
+    "verified_facts": [
+     "the baker’s signature",
+     "only four ingredients",
+     "baked throughout the day in small batches"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 5,
+   "work": 6,
+   "data": 42,
+   "dog": 6,
+   "world": 7
+  },
+  "seconds": 4.1
+ },
+ {
+  "date": "2026-12-05",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_xylitol",
+  "title": "무설탕 껌이 강아지에게 위험한 이유",
+  "intro": "가방이나 식탁에 무설탕 껌을 올려 두고 있진 않나요?",
+  "content_hash": "94a3094c55520aa5",
+  "visual_style": "handdrawn",
+  "cover_hash": "30b1b072f8d8e411",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 식품의약국(FDA)",
+    "source_url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
+    "source_domain": "www.fda.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:34+09:00",
+    "verified_facts": [
+     "within 10 to 60 minutes",
+     "up to 12 to 24 hours",
+     "some peanut and nut butters"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 5,
+   "work": 6,
+   "data": 42,
+   "dog": 6,
+   "world": 6
+  },
+  "seconds": 3.0
+ },
+ {
+  "date": "2026-12-06",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_internet_asia",
+  "title": "인터넷 이용률, 아시아 여섯 나라 비교",
+  "intro": "인터넷 이용률, 다른 나라와 나란히 놓으면 한국은 어디쯤일까요?",
+  "content_hash": "d6d2027af121dbc3",
+  "visual_style": "flat",
+  "cover_hash": "08a0a2809c92f1a9",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 IT.NET.USER.ZS",
+    "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2024년",
+    "retrieval_date": "2026-12-02T15:11:37+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 5,
+   "work": 6,
+   "data": 42,
+   "dog": 5,
+   "world": 6
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-07",
+  "status": "PREPARED",
+  "category": "world",
+  "topic_id": "world_hawker",
+  "title": "싱가포르의 동네 식당, 호커센터",
+  "intro": "아침도 점심도 저녁도 같은 곳에서 이웃과 먹는 도시가 있습니다.",
+  "content_hash": "50904c7089105553",
+  "visual_style": "editorial",
+  "cover_hash": "88a0a0c48ab2ca86",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 싱가포르 호커 문화",
+    "source_url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:41+09:00",
+    "verified_facts": [
+     "community dining rooms",
+     "Evolved from street food culture",
+     "chess-playing"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 5,
+   "work": 6,
+   "data": 41,
+   "dog": 5,
+   "world": 6
+  },
+  "seconds": 3.9
+ },
+ {
+  "date": "2026-12-08",
+  "status": "PREPARED",
+  "category": "life",
+  "topic_id": "life_phishing",
+  "title": "결제 확인 문자, 누르기 전에 볼 것",
+  "intro": "은행이나 쇼핑몰 이름으로 온 문자, 링크부터 누르고 있지 않나요?",
+  "content_hash": "6b583530e631ffb8",
+  "visual_style": "papercut",
+  "cover_hash": "94b2a24da8e2e28a",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 연방거래위원회(FTC)",
+    "source_url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams",
+    "source_domain": "consumer.ftc.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:45+09:00",
+    "verified_facts": [
+     "trick you into clicking on a link or opening an attachment",
+     "using multi-factor authentication",
+     "some suspicious activity or log-in attempts"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 5,
+   "work": 6,
+   "data": 41,
+   "dog": 5,
+   "world": 5
+  },
+  "seconds": 3.5
+ },
+ {
+  "date": "2026-12-09",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_clipboard",
+  "title": "복사한 내용을 덮어썼다면 Win+V",
+  "intro": "복사해 둔 문장을 다른 복사로 덮어써서 다시 찾아 헤맨 적 있나요?",
+  "content_hash": "1e9f2287189eeedd",
+  "visual_style": "dataviz",
+  "cover_hash": "684c1d0d307e4f58",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://support.microsoft.com/en-us/windows/using-the-clipboard-30375039-ce71-9fe4-5b30-21b7aab6b13f"
+  ],
+  "sources": [
+   {
+    "source_title": "Microsoft 지원: 클립보드 사용",
+    "source_url": "https://support.microsoft.com/en-us/windows/using-the-clipboard-30375039-ce71-9fe4-5b30-21b7aab6b13f",
+    "source_domain": "support.microsoft.com",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:48+09:00",
+    "verified_facts": [
+     "select Windows logo key + V",
+     "cleared each time you restart your PC, except for the items you’ve pinned",
+     "4 MB per item"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 4,
+   "work": 6,
+   "data": 41,
+   "dog": 5,
+   "world": 5
+  },
+  "seconds": 3.0
+ },
+ {
+  "date": "2026-12-10",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_homedanger",
+  "title": "과자 봉지도 위험합니다: 집 안 점검",
+  "intro": "다 먹은 과자 봉지를 바닥이나 낮은 탁자에 두고 있진 않나요?",
+  "content_hash": "935afbd4a2db989f",
+  "visual_style": "handdrawn",
+  "cover_hash": "32b1f072e8696189",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 식품의약국(FDA) 동물건강",
+    "source_url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet",
+    "source_domain": "www.fda.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:51+09:00",
+    "verified_facts": [
+     "the bag can wrap around his nose and mouth",
+     "corn cobs, and bones can get stuck",
+     "Antifreeze"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 4,
+   "work": 5,
+   "data": 41,
+   "dog": 5,
+   "world": 5
+  },
+  "seconds": 2.9
+ },
+ {
+  "date": "2026-12-11",
+  "status": "PREPARED",
+  "category": "life",
+  "topic_id": "life_handwash",
+  "title": "손 씻기, 20초를 채우는 다섯 단계",
+  "intro": "물만 묻히고 나온 손, 정말 씻었다고 할 수 있을까요?",
+  "content_hash": "514543d2bd18503b",
+  "visual_style": "flat",
+  "cover_hash": "30f070f09a88a093",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.cdc.gov/clean-hands/about/index.html"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 질병통제예방센터(CDC)",
+    "source_url": "https://www.cdc.gov/clean-hands/about/index.html",
+    "source_domain": "www.cdc.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:54+09:00",
+    "verified_facts": [
+     "Scrub your hands for at least 20 seconds",
+     "at least 60% alcohol",
+     "After handling pet food or pet treats"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 4,
+   "work": 5,
+   "data": 41,
+   "dog": 4,
+   "world": 5
+  },
+  "seconds": 3.4
+ },
+ {
+  "date": "2026-12-12",
+  "status": "PREPARED",
+  "category": "world",
+  "topic_id": "world_sauna",
+  "title": "인구 550만 나라에 사우나가 330만 개",
+  "intro": "사우나가 집 안의 당연한 공간인 나라가 있다는 것, 알고 있었나요?",
+  "content_hash": "05ad81afc4e29551",
+  "visual_style": "editorial",
+  "cover_hash": "8c90a2cc9492d28e",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 핀란드 사우나",
+    "source_url": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:11:58+09:00",
+    "verified_facts": [
+     "With 3.3 million saunas in a country of 5.5 million inhabitants",
+     "casting water onto a stack of heated stones"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 5,
+   "data": 41,
+   "dog": 4,
+   "world": 5
+  },
+  "seconds": 4.0
+ },
+ {
+  "date": "2026-12-13",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_forest_trend",
+  "title": "한국 산림 면적 비율, 2013년과 2024년",
+  "intro": "한국의 산림 면적 비율, 11년 사이 어떻게 달라졌을까요?",
+  "content_hash": "db3f3c770e470167",
+  "visual_style": "magazine",
+  "cover_hash": "3010686000e0e8b1",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 AG.LND.FRST.ZS",
+    "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2024년",
+    "retrieval_date": "2026-12-02T15:12:01+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 5,
+   "data": 41,
+   "dog": 4,
+   "world": 4
+  },
+  "seconds": 2.9
+ },
+ {
+  "date": "2026-12-14",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_alone",
+  "title": "혼자 있을 때만 짖는다면 살펴볼 신호",
+  "intro": "외출하고 돌아오면 문틀이 긁혀 있거나 이웃에게 짖는다는 말을 듣나요?",
+  "content_hash": "cf78e98ce9b47c59",
+  "visual_style": "handdrawn",
+  "cover_hash": "31b2f2b1a8e8c481",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety"
+  ],
+  "sources": [
+   {
+    "source_title": "ASPCA 분리불안 안내",
+    "source_url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety",
+    "source_domain": "www.aspca.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:04+09:00",
+    "verified_facts": [
+     "bark or howl when left alone",
+     "dig at doors and doorways",
+     "walk or trot along a specific path"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 5,
+   "data": 40,
+   "dog": 4,
+   "world": 4
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-15",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_flashfill",
+  "title": "엑셀 이름 나누기, 함수 없이 Ctrl+E",
+  "intro": "명단 수백 줄을 복사해 붙이며 이름을 하나씩 나누고 있나요?",
+  "content_hash": "3a8384d8a8794fae",
+  "visual_style": "dataviz",
+  "cover_hash": "6a4d5d0d307e5678",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://support.microsoft.com/en-us/office/using-flash-fill-in-excel-3f9bcf1e-db93-4890-94a0-1578341f73f7"
+  ],
+  "sources": [
+   {
+    "source_title": "Microsoft 지원: 빠른 채우기",
+    "source_url": "https://support.microsoft.com/en-us/office/using-flash-fill-in-excel-3f9bcf1e-db93-4890-94a0-1578341f73f7",
+    "source_domain": "support.microsoft.com",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:07+09:00",
+    "verified_facts": [
+     "Flash Fill automatically fills your data when it senses a pattern",
+     "press Ctrl+E"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 5,
+   "data": 40,
+   "dog": 3,
+   "world": 4
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-16",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_child_compare",
+  "title": "14세 이하 인구 비율, 여섯 나라 비교",
+  "intro": "14세 이하 인구 비율, 다른 나라와 나란히 놓으면 한국은 어디쯤일까요?",
+  "content_hash": "7d019b2974fa510d",
+  "visual_style": "editorial",
+  "cover_hash": "8c94924ca2825ca3",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 SP.POP.0014.TO.ZS",
+    "source_url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2025년",
+    "retrieval_date": "2026-12-02T15:12:10+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 4,
+   "data": 40,
+   "dog": 3,
+   "world": 4
+  },
+  "seconds": 2.9
+ },
+ {
+  "date": "2026-12-17",
+  "status": "PREPARED",
+  "category": "world",
+  "topic_id": "world_coffee",
+  "title": "커피를 다 마신 뒤가 시작인 튀르키예 커피",
+  "intro": "커피를 다 마시면 바로 잔을 치우시나요?",
+  "content_hash": "cb24320bc03cf0e0",
+  "visual_style": "soft3d",
+  "cover_hash": "397879b08e8181a3",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 튀르키예 커피",
+    "source_url": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:14+09:00",
+    "verified_facts": [
+     "accompanied by a glass of water",
+     "often used to tell a person’s fortune",
+     "engagement ceremonies"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 4,
+   "data": 39,
+   "dog": 3,
+   "world": 4
+  },
+  "seconds": 4.0
+ },
+ {
+  "date": "2026-12-18",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_plain",
+  "title": "읽히는 보고서는 첫 문장이 다릅니다",
+  "intro": "열심히 쓴 보고서인데 그래서 결론이 뭐냐는 말을 들은 적 있나요?",
+  "content_hash": "8e64620b4fd6a5b4",
+  "visual_style": "magazine",
+  "cover_hash": "7070f2b0c0e06089",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://digital.gov/guides/plain-language/principles"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 정부 Digital.gov 쉬운 글쓰기 안내",
+    "source_url": "https://digital.gov/guides/plain-language/principles",
+    "source_domain": "digital.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:17+09:00",
+    "verified_facts": [
+     "write for your audience",
+     "Have a topic sentence",
+     "Summarize lengthy documents up-front",
+     "Use the active voice"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 4,
+   "data": 39,
+   "dog": 3,
+   "world": 3
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-19",
+  "status": "PREPARED",
+  "category": "world",
+  "topic_id": "world_pizza",
+  "title": "나폴리 피자는 공연처럼 만들어집니다",
+  "intro": "피자 반죽을 돌리는 모습, 묘기라고만 생각했나요?",
+  "content_hash": "b8e4a570d84bcdcd",
+  "visual_style": "papercut",
+  "cover_hash": "8882804d90f2fa86",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 나폴리 피자이올로",
+    "source_url": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:22+09:00",
+    "verified_facts": [
+     "four different phases",
+     "about 3,000 Pizzaiuoli",
+     "wood-fired oven"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 3,
+   "data": 39,
+   "dog": 3,
+   "world": 3
+  },
+  "seconds": 4.3
+ },
+ {
+  "date": "2026-12-20",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_filename",
+  "title": "파일 이름 규칙, 이것만은 피하세요",
+  "intro": "파일 이름에 어떤 문자를 쓰면 안 되는지 헷갈린 적 있나요?",
+  "content_hash": "1db1a0851a357478",
+  "visual_style": "flat",
+  "cover_hash": "b1f0e9b0ce80e9a3",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
+  ],
+  "sources": [
+   {
+    "source_title": "Microsoft Learn: 파일 이름 규칙",
+    "source_url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file",
+    "source_domain": "learn.microsoft.com",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:25+09:00",
+    "verified_facts": [
+     "Do not assume case sensitivity",
+     "Do not end a file or directory name with a space or a period",
+     "CON, PRN, AUX, NUL"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 3,
+   "data": 39,
+   "dog": 3,
+   "world": 2
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-21",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_hygiene",
+  "title": "강아지와 아이가 함께 사는 집의 기본",
+  "intro": "순한 강아지니까 괜찮다며 아이와 둘만 남겨 둔 적 있나요?",
+  "content_hash": "304ec8c7c2b81183",
+  "visual_style": "handdrawn",
+  "cover_hash": "30b1b070f868d8a3",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.cdc.gov/healthy-pets/about/dogs.html"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 질병통제예방센터(CDC)",
+    "source_url": "https://www.cdc.gov/healthy-pets/about/dogs.html",
+    "source_domain": "www.cdc.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:28+09:00",
+    "verified_facts": [
+     "Always supervise children while playing with dogs",
+     "even if you use a bag",
+     "children under 5 years of age"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 2,
+   "data": 39,
+   "dog": 3,
+   "world": 2
+  },
+  "seconds": 3.1
+ },
+ {
+  "date": "2026-12-22",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_gitrestore",
+  "title": "커밋 전 실수, git restore로 되돌리기",
+  "intro": "파일을 잘못 고쳤거나 엉뚱한 파일을 스테이징한 적 있나요?",
+  "content_hash": "f99ab3423ce6489a",
+  "visual_style": "magazine",
+  "cover_hash": "7070faa0c8c8e831",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://git-scm.com/docs/git-restore"
+  ],
+  "sources": [
+   {
+    "source_title": "Git 공식 문서: git-restore",
+    "source_url": "https://git-scm.com/docs/git-restore",
+    "source_domain": "git-scm.com",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:31+09:00",
+    "verified_facts": [
+     "--staged",
+     "Restore working tree files"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 2,
+   "data": 39,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 2.8
+ },
+ {
+  "date": "2026-12-23",
+  "status": "PREPARED",
+  "category": "life",
+  "topic_id": "life_leak",
+  "title": "새는 물, 집에서 2시간이면 확인합니다",
+  "intro": "물을 더 쓴 것 같지 않은데 수도요금이 오른 적 있나요?",
+  "content_hash": "543d17b20797beb2",
+  "visual_style": "papercut",
+  "cover_hash": "9c888147f6b0b886",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.epa.gov/watersense/fix-leak-week"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 환경보호청(EPA) WaterSense",
+    "source_url": "https://www.epa.gov/watersense/fix-leak-week",
+    "source_domain": "www.epa.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:34+09:00",
+    "verified_facts": [
+     "before and after a two-hour period when no water is being used",
+     "If any color shows up in the bowl after 10 minutes"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 3,
+   "work": 1,
+   "data": 39,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 3.4
+ },
+ {
+  "date": "2026-12-24",
+  "status": "PREPARED",
+  "category": "work",
+  "topic_id": "work_df",
+  "title": "서버가 멈췄다면 디스크부터: df 명령어",
+  "intro": "갑자기 서비스가 저장을 못 할 때, 로그부터 뒤지고 있나요?",
+  "content_hash": "33bb010a1a4788b5",
+  "visual_style": "handdrawn",
+  "cover_hash": "70b1e060f0f0e821",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://man7.org/linux/man-pages/man1/df.1.html"
+  ],
+  "sources": [
+   {
+    "source_title": "Linux man-pages: df(1)",
+    "source_url": "https://man7.org/linux/man-pages/man1/df.1.html",
+    "source_domain": "man7.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:38+09:00",
+    "verified_facts": [
+     "list inode information instead of block usage",
+     "print sizes in powers of 1024"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 2,
+   "work": 1,
+   "data": 39,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 3.5
+ },
+ {
+  "date": "2026-12-25",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_health_compare",
+  "title": "GDP 대비 의료비, 여섯 나라 비교",
+  "intro": "GDP 대비 의료비, 다른 나라와 나란히 놓으면 한국은 어디쯤일까요?",
+  "content_hash": "3a279b75d5a4bf39",
+  "visual_style": "editorial",
+  "cover_hash": "98b19258c48418a3",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 SH.XPD.CHEX.GD.ZS",
+    "source_url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2023년",
+    "retrieval_date": "2026-12-02T15:12:41+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 2,
+   "work": 0,
+   "data": 39,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 3.1
+ },
+ {
+  "date": "2026-12-26",
+  "status": "PREPARED",
+  "category": "life",
+  "topic_id": "life_mold",
+  "title": "곰팡이, 닦기 전에 물기부터",
+  "intro": "벽지 곰팡이를 닦았는데 며칠 뒤 같은 자리에 또 올라온 적 있나요?",
+  "content_hash": "def274563a744497",
+  "visual_style": "flat",
+  "cover_hash": "b1f071f08c9091a3",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 환경보호청(EPA)",
+    "source_url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+    "source_domain": "www.epa.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:44+09:00",
+    "verified_facts": [
+     "The key to mold control is moisture control",
+     "within 24-48 hours",
+     "none of them will grow without water or moisture"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 2,
+   "work": 0,
+   "data": 38,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 3.2
+ },
+ {
+  "date": "2026-12-27",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_bodylang",
+  "title": "하품하는 강아지, 졸린 게 아닐 수도 있어요",
+  "intro": "낯선 사람 앞에서 강아지가 하품하거나 입술을 핥는 모습, 본 적 있나요?",
+  "content_hash": "0d9610765463b915",
+  "visual_style": "papercut",
+  "cover_hash": "8ca2820db0f2e88e",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/understanding"
+  ],
+  "sources": [
+   {
+    "source_title": "RSPCA 강아지 몸짓 안내",
+    "source_url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/understanding",
+    "source_domain": "www.rspca.org.uk",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:48+09:00",
+    "verified_facts": [
+     "bottom raised",
+     "licking their lips",
+     "speak to your vet first"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 1,
+   "work": 0,
+   "data": 38,
+   "dog": 2,
+   "world": 2
+  },
+  "seconds": 3.9
+ },
+ {
+  "date": "2026-12-28",
+  "status": "PREPARED",
+  "category": "life",
+  "topic_id": "life_food_2h",
+  "title": "식탁 위 음식, 2시간 안에 냉장고로",
+  "intro": "저녁을 먹고 남은 반찬, 나중에 치우려고 식탁에 그대로 둔 적 있나요?",
+  "content_hash": "726eca98fe9a3807",
+  "visual_style": "soft3d",
+  "cover_hash": "317879f0879c88b3",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f"
+  ],
+  "sources": [
+   {
+    "source_title": "미국 농무부 식품안전검사국(FSIS)",
+    "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f",
+    "source_domain": "www.fsis.usda.gov",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:51+09:00",
+    "verified_facts": [
+     "Never leave food out of refrigeration over 2 hours",
+     "doubling in number in as little as 20 minutes",
+     "internal temperature of 165 °F"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 1,
+   "work": 0,
+   "data": 38,
+   "dog": 1,
+   "world": 2
+  },
+  "seconds": 3.1
+ },
+ {
+  "date": "2026-12-29",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_womenwork_asia",
+  "title": "여성 경제활동 참가율, 아시아 여섯 나라 비교",
+  "intro": "여성 경제활동 참가율, 다른 나라와 나란히 놓으면 한국은 어디쯤일까요?",
+  "content_hash": "03bf7f59d7ba47ed",
+  "visual_style": "magazine",
+  "cover_hash": "3010686000f4f490",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 SL.TLF.CACT.FE.ZS",
+    "source_url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2025년",
+    "retrieval_date": "2026-12-02T15:12:55+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 0,
+   "work": 0,
+   "data": 38,
+   "dog": 1,
+   "world": 2
+  },
+  "seconds": 3.4
+ },
+ {
+  "date": "2026-12-30",
+  "status": "PREPARED",
+  "category": "dog",
+  "topic_id": "dog_foods",
+  "title": "나눠 주면 안 되는 사람 음식",
+  "intro": "간절한 눈빛에 못 이겨 식탁 음식을 나눠 준 적 있나요?",
+  "content_hash": "03b9f075745718a3",
+  "visual_style": "flat",
+  "cover_hash": "b2f0b1b88ed1b0a7",
+  "cards": 5,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+  ],
+  "sources": [
+   {
+    "source_title": "ASPCA 동물중독관리센터",
+    "source_url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+    "source_domain": "www.aspca.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:12:58+09:00",
+    "verified_facts": [
+     "can lead to kidney damage",
+     "red blood cell damage",
+     "Macadamia nuts can cause weakness",
+     "note the amount ingested"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 0,
+   "work": 0,
+   "data": 37,
+   "dog": 1,
+   "world": 2
+  },
+  "seconds": 3.0
+ },
+ {
+  "date": "2026-12-31",
+  "status": "PREPARED",
+  "category": "data",
+  "topic_id": "data_urban_compare",
+  "title": "도시 인구 비율, 여섯 나라 비교",
+  "intro": "도시 인구 비율, 다른 나라와 나란히 놓으면 한국은 어디쯤일까요?",
+  "content_hash": "71201b271748a115",
+  "visual_style": "editorial",
+  "cover_hash": "9492924ca2825ca3",
+  "cards": 6,
+  "post_format": "profile_schedule",
+  "source_urls": [
+   "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KR"
+  ],
+  "sources": [
+   {
+    "source_title": "세계은행 SP.URB.TOTL.IN.ZS",
+    "source_url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KR",
+    "source_domain": "data.worldbank.org",
+    "data_reference_date": "2025년",
+    "retrieval_date": "2026-12-02T15:13:00+09:00",
+    "verified_facts": [
+     "세계은행 API 응답값"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 0,
+   "work": 0,
+   "data": 37,
+   "dog": 0,
+   "world": 2
+  },
+  "seconds": 2.8
+ }
+]
