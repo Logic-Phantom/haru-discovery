@@ -1,5 +1,48 @@
 [
  {
+  "date": "2026-12-02",
+  "status": "PUBLISHED",
+  "category": "world",
+  "topic_id": "world_lavash",
+  "title": "1분이면 굽는 빵, 아르메니아 라바시",
+  "intro": "구운 빵을 몇 달 동안 두고 먹는 곳이 있습니다.",
+  "content_hash": "2c576aaa4397c4e3",
+  "visual_style": "papercut",
+  "cover_hash": "809282259ab0a08a",
+  "cards": 5,
+  "post_format": "profile_manual",
+  "source_urls": [
+   "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985"
+  ],
+  "sources": [
+   {
+    "source_title": "유네스코 인류무형문화유산: 라바시",
+    "source_url": "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985",
+    "source_domain": "ich.unesco.org",
+    "data_reference_date": null,
+    "retrieval_date": "2026-12-02T15:28:34+09:00",
+    "verified_facts": [
+     "thirty seconds to a minute",
+     "preserved for up to six months",
+     "placed on the shoulders of newlyweds"
+    ]
+   }
+  ],
+  "fact_verification_status": "VERIFIED",
+  "repairs": 0,
+  "rejected": [],
+  "ai_written": false,
+  "stock": {
+   "life": 0,
+   "work": 0,
+   "data": 36,
+   "dog": 0,
+   "world": 2
+  },
+  "seconds": 5.4,
+  "published_at": "2026-12-02T15:27:00+09:00"
+ },
+ {
   "date": "2026-12-03",
   "status": "SCHEDULED",
   "category": "life",
