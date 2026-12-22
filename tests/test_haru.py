@@ -237,3 +237,33 @@ def test_scheduled_day_is_not_published_again(live):
     st.put({"date": core.now().date().isoformat(), "status": "SCHEDULED", "category": "life", "topic_id": "x", "title": "x"})
     g = Graph()
     assert live(g)["skipped"] and g.feed == 0 and len(st.published()) == 1
+
+
+# ---------------------------------------------------------------- Gemini 도입 문장 (가짜 응답)
+def _gemini(monkeypatch, status, payload):
+    sent = []
+    def post(url, **kw):
+        sent.append((url, kw["json"]))
+        return httpx.Response(status, json=payload, request=httpx.Request("POST", url))
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(writer.httpx, "post", post)
+    return sent
+
+
+def test_gemini_intro_reads_3x_response(monkeypatch, capsys):
+    intro = "냉장고 문을 열고 한참 서 있던 적 있으신가요?"
+    body = json.dumps({"intro": intro}, ensure_ascii=False)
+    sent = _gemini(monkeypatch, 200, {"modelVersion": "gemini-other", "candidates": [{"content": {"parts": [
+        {"text": "생각", "thought": True}, {"text": body[:9]}, {"text": body[9:]}]}}]})
+    assert writer.gemini_intro({"title": "제목", "intro": "기존"}, []) == intro
+    assert "gemini-3.8-flash" in sent[0][0] and "temperature" not in sent[0][1]["generationConfig"]
+    out = capsys.readouterr()
+    assert "gemini-other" in out.out + out.err
+
+
+@pytest.mark.parametrize("status,payload", [(429, {}), (500, {}), (200, {}), (200, {"candidates": [{"content": {"parts": [{"text": "x", "thought": True}]}}]})])
+def test_gemini_failure_uses_prepared_intro(monkeypatch, status, payload):
+    _gemini(monkeypatch, status, payload)
+    t = topics.candidates(DAY, [])[0]
+    c = writer.compose(t, DAY.isoformat(), [])
+    assert c["intro"] == t["intro"] and c["ai_written"] is False
