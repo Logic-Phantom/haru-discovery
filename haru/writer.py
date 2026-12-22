@@ -16,11 +16,16 @@ def gemini_intro(t: dict, recent: list[str]) -> str | None:
         r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{g['model']}:generateContent",
                        headers={"x-goog-api-key": key}, timeout=60,
                        json={"contents": [{"parts": [{"text": prompt}]}],
-                             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9}})
+                             "generationConfig": {"responseMimeType": "application/json"}})   # temperature는 3.x에서 폐지
         if r.status_code != 200:
             log(f"Gemini {r.status_code} → 준비된 문장 사용 (유료 전환 없음)")
             return None
-        s = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])["intro"].strip()
+        data = r.json()
+        used = data.get("modelVersion") or "알 수 없음"   # 지원이 끝난 모델은 오류 없이 다른 모델로 넘어간다
+        log(f"Gemini 응답 모델: {used}" + ("" if used.startswith(g["model"]) else f" (설정은 {g['model']})"))
+        # 생각(thought) 조각은 빼고, 나뉜 답변은 이어 붙인다
+        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"] if not p.get("thought"))
+        s = json.loads(text)["intro"].strip()
     except Exception as e:  # 보조 기능: 어떤 오류든 준비된 문장으로 계속
         log(f"Gemini 실패({type(e).__name__}) → 준비된 문장 사용")
         return None

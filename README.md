@@ -235,6 +235,11 @@ state 브랜치  history.json (최근 120일)
 2. **1월 글 31일분 제작**: 카드를 전부 눈으로 확인. 1월 19일 표지는 본문과 맞지 않아 문구를 고쳐 다시 만듦.
    - 만드는 도중 세계은행 서버가 502 오류로 멈춰, 1월 20일까지는 글 주제로 채우고 데이터 글 3개는 복구 뒤 21일 이후에 넣음.
 3. **예약**: 1월 1일~20일 글 20개를 07:00 전체 공개로 예약. 예약 목록 29건(12월 9건 포함)이 원본과 일치.
+4. **Gemini 모델 교체**: `gemini-2.5-flash` → `gemini-3.8-flash`. 이전 모델은 12월 1일부터 오류 없이 `gemini-3.5-flash-lite`로 넘어가고 있었음. 새 모델은 무료 등급에서 쓸 수 있음.
+   - 폐지된 `temperature`를 보내지 않고, 생각 조각을 빼고 답변만 읽으며, 실제 응답 모델을 로그에 남김 (`haru/writer.py`, `config/settings.yaml`).
+   - 한도 초과·오류·빈 답이면 지금처럼 준비된 문장을 씀.
+   - 테스트 `python -m pytest -q` 79개 통과(5개 추가, 가짜 응답). 실제 Gemini 호출은 확인하지 못함(키 없음).
+   - 근거: [모델 지원 종료](https://ai.google.dev/gemini-api/docs/deprecations)·[가격](https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash)·[3.8 변경점](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.8) (2026-12-22 확인)
 
 ### 남은 일
 
