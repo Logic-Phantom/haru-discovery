@@ -117,3 +117,122 @@
   summary: ["점토 화덕 벽에 굽기", "30초~1분이면 완성", "여럿이 함께 만드는 빵"]
   tags: ["아르메니아", "라바시", "세계음식"]
   sources: [{title: "유네스코 인류무형문화유산: 라바시", url: "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985", quotes: ["thirty seconds to a minute", "preserved for up to six months", "placed on the shoulders of newlyweds"]}]
+- id: world_joumou
+  icons: [soup, heart, users]
+  title: "새해 첫 끼가 호박 수프인 나라, 아이티"
+  hook: "새해 첫 끼로\n호박 수프를 먹는 나라"
+  sub: "자유를 뜻하는 아이티의 수무 수프"
+  intro: "우리가 새해에 떡국을 먹듯, 아이티에는 호박 수프가 있습니다."
+  why: "1월 1일은 아이티의 독립 기념일이기도 합니다. 예전에는 노예 주인만 먹던 수프가 독립 뒤 자유의 상징이 됐습니다."
+  points:
+    - {h: "주재료는 호박", t: "카리브해 원주민이 기르던 호박 품종을 씁니다."}
+    - {h: "건더기도 넉넉하게", t: "채소·플랜틴·고기·파스타·향신료를 넣습니다."}
+    - {h: "온 가족이 함께", t: "아이들도 재료 준비를 돕습니다."}
+    - {h: "일요일 아침에도", t: "평소 일요일 아침 식사로도 먹습니다."}
+  caution: ["집마다 재료와 맛이 다를 수 있습니다", "카리브해와 중남미에도 비슷한 수프가 있습니다", "2021년 유네스코 목록에 올랐습니다"]
+  action: "올해 우리 집 새해 음식에는 어떤 뜻이 있는지 이야기해 보세요."
+  summary: ["1월 1일의 첫 끼", "자유와 존엄의 상징", "2021년 무형문화유산"]
+  tags: ["아이티", "새해음식", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 수무 수프", url: "https://ich.unesco.org/en/RL/joumou-soup-01853", quotes: ["Originally reserved for slave owners", "it constitutes the first meal of the year", "traditional Sunday breakfast", "children help to prepare the ingredients"]}]
+- id: world_ger
+  icons: [house, wind, users]
+  title: "접어서 이사하는 집, 몽골 게르"
+  hook: "이사할 때\n집을 접어서 간다고?"
+  sub: "유목민과 함께 움직이는 집 게르"
+  intro: "이삿짐에 집까지 넣어 옮기는 사람들이 있습니다."
+  why: "게르는 접어서 싣고 다닐 만큼 가볍고, 몇 번이고 다시 세울 만큼 튼튼합니다. 몽골의 거센 봄바람도 견딥니다."
+  points:
+    - {h: "둥근 나무 뼈대", t: "벽과 기둥, 뾰족한 지붕으로 이루어집니다."}
+    - {h: "펠트와 천을 덮기", t: "흰 펠트와 천을 씌우고 줄로 조입니다."}
+    - {h: "동물 털로 만든 줄", t: "바닥에는 손으로 꿰맨 펠트를 깝니다."}
+    - {h: "세우는 일은 온 가족이", t: "아이들은 어른을 보며 배웁니다."}
+  caution: ["모든 몽골 사람이 게르에 사는 것은 아닙니다", "이웃 나라에도 비슷한 이동식 집이 있습니다", "2013년 유네스코 목록에 올랐습니다"]
+  action: "우리 집에서 접어 옮길 수 있는 것이 몇 가지나 되는지 떠올려 보세요."
+  summary: ["접고 옮기고 다시 세우기", "나무 뼈대에 펠트", "만드는 법은 함께 전수"]
+  tags: ["몽골", "게르", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 몽골 게르", url: "https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872", quotes: ["light enough for nomads to carry", "fierce spring winds", "ropes of animal hair", "always family operations"]}]
+- id: world_cay
+  icons: [coffee, leaf, message-circle]
+  title: "차는 배 모양 잔에, 아제르바이잔과 튀르키예"
+  hook: "허리가 잘록한\n작은 찻잔의 정체"
+  sub: "손님을 맞는 홍차 차이 이야기"
+  intro: "손님이 오면 가장 먼저 무엇을 내어 주시나요?"
+  why: "아제르바이잔과 튀르키예에서 차는 환대를 보여 주는 방법입니다. 사람 사이를 잇고 중요한 날을 기념할 때도 마십니다."
+  points:
+    - {h: "주로 홍차", t: "갓 우려 뜨거울 때 냅니다."}
+    - {h: "서양배 모양 잔", t: "유리·도자기·은으로 만든 잔을 씁니다."}
+    - {h: "달콤한 곁들임", t: "설탕·레몬·잼·말린 과일을 함께 냅니다."}
+    - {h: "향신료를 넣는 지역도", t: "아제르바이잔 일부에서는 계피나 생강을 넣습니다."}
+  caution: ["지역과 가정마다 우리는 방법이 다릅니다", "튀르키예 커피와는 따로 등재된 문화입니다", "2022년 두 나라가 함께 유네스코 목록에 올렸습니다"]
+  action: "오늘은 티백 대신 찻잎을 우려 레몬 한 조각을 곁들여 보세요."
+  summary: ["환대를 뜻하는 홍차", "서양배 모양 잔", "잼과 말린 과일 곁들이기"]
+  tags: ["튀르키예", "아제르바이잔", "차문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 차이 문화", url: "https://ich.unesco.org/en/RL/culture-of-cay-tea-a-symbol-of-identity-hospitality-and-social-interaction-01685", quotes: ["in pear-shaped cups", "sugar, lemon slices, jams and dried fruits", "cinnamon, ginger and thyme", "primarily harvest and consume black tea"]}]
+- id: world_icepool
+  icons: [thermometer, droplets, users]
+  title: "추운 나라의 야외 수영장, 아이슬란드"
+  hook: "추운데도\n야외 수영장에 간다"
+  sub: "아이슬란드 사람들의 동네 사랑방"
+  intro: "찬 바람이 부는 날, 바깥 수영장에 갈 마음이 드시나요?"
+  why: "아이슬란드에서는 데운 야외 수영장이 일상입니다. 운동도 하고 쉬기도 하며 이웃을 만납니다."
+  points:
+    - {h: "누구나 오는 곳", t: "나이와 배경에 상관없이 함께 씁니다."}
+    - {h: "온수 욕조는 토론장", t: "몸을 담그고 이런저런 이야기를 나눕니다."}
+    - {h: "아기 때부터", t: "부모가 아기를 데리고 옵니다."}
+    - {h: "수영도 예절도 배우기", t: "아이들은 수업과 어른을 보며 규칙을 익힙니다."}
+  caution: ["모든 아이슬란드 사람의 습관이 같다는 뜻은 아닙니다", "수영장마다 이용 규칙이 다르니 먼저 확인합니다", "2025년 유네스코 목록에 올랐습니다"]
+  action: "아이슬란드에 간다면 유명 온천 말고 동네 수영장도 들러 보세요."
+  summary: ["데운 야외 수영장이 일상", "온수 욕조에서 대화", "2025년 무형문화유산"]
+  tags: ["아이슬란드", "수영장", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 아이슬란드 수영장", url: "https://ich.unesco.org/en/RL/swimming-pool-culture-in-iceland-02249", quotes: ["widespread use of heated outdoor pools", "hot tubs have become informal debating parlours", "parents bringing infants to the pool"]}]
+- id: world_mybreakfast
+  icons: [utensils, sun, users]
+  title: "아침밥으로 이웃이 되는 나라, 말레이시아"
+  hook: "아침 식탁에\n여러 문화가 모인다"
+  sub: "나시르막과 로티차나이의 아침"
+  intro: "바쁜 아침, 혼자 빵 한 조각으로 때우고 있진 않나요?"
+  why: "말레이시아의 아침 식사는 음식과 함께 시간을 나누는 문화입니다. 여러 민족이 서로의 음식을 즐깁니다."
+  points:
+    - {h: "나시르막", t: "아침 식탁의 대표 전통 음식입니다."}
+    - {h: "로티차나이", t: "나시르막과 함께 유네스코가 소개한 음식입니다."}
+    - {h: "테타릭", t: "아침에 함께 마시는 음료입니다."}
+    - {h: "부담 없는 한 끼", t: "값이 저렴하고 든든해 누구나 즐깁니다."}
+  caution: ["지역과 가정마다 아침 메뉴가 다릅니다", "한 민족의 음식이 모두의 음식이 된 경우가 많습니다", "2024년 유네스코 목록에 올랐습니다"]
+  action: "이번 주말 아침은 가족이나 친구와 함께 먹어 보세요."
+  summary: ["함께 먹는 아침", "민족을 넘어 나누는 음식", "2024년 무형문화유산"]
+  tags: ["말레이시아", "아침식사", "세계음식"]
+  sources: [{title: "유네스코 인류무형문화유산: 말레이시아 아침 식사", url: "https://ich.unesco.org/en/RL/breakfast-culture-in-malaysia-dining-experience-in-a-multi-ethnic-society-02113", quotes: ["spending time together over a morning meal", "Nasi Lemak, Roti Canai and drinks Teh Tarik", "an affordable and complete meal to start the day"]}]
+- id: world_truffle
+  icons: [dog, trees, search]
+  title: "땅속 버섯을 찾는 강아지, 이탈리아 트러플"
+  hook: "숲에서 보물을 찾는\n강아지가 있다"
+  sub: "이탈리아 트러플 사냥꾼 타르투파이"
+  intro: "비싼 식재료로 알려진 트러플, 누가 찾아내는지 아시나요?"
+  why: "트러플은 식물 뿌리 근처 땅속에서 자랍니다. 이탈리아에서는 훈련받은 개와 함께 찾습니다."
+  points:
+    - {h: "사냥꾼은 타르투파이", t: "주로 시골과 작은 마을에 삽니다."}
+    - {h: "먼저 찾기", t: "훈련받은 개가 자라는 자리를 알려 줍니다."}
+    - {h: "그다음 캐기", t: "특별한 삽으로 흙을 망치지 않게 꺼냅니다."}
+    - {h: "말로 전하는 지식", t: "이야기와 일화로 수백 년 이어졌습니다."}
+  caution: ["산에서 모르는 버섯을 함부로 캐거나 먹지 않습니다", "땅속에서 자라 눈으로는 찾기 어렵습니다", "2021년 유네스코 목록에 올랐습니다"]
+  action: "집에서 강아지와 간식 숨기기 놀이로 코 쓰는 시간을 만들어 보세요."
+  summary: ["개와 사람이 한 팀", "찾기와 캐기 두 단계", "흙을 지키는 특별한 삽"]
+  tags: ["이탈리아", "트러플", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 이탈리아 트러플 사냥", url: "https://ich.unesco.org/en/RL/truffle-hunting-and-extraction-in-italy-traditional-knowledge-and-practice-01395", quotes: ["with the help of a trained dog", "without disturbing the soil conditions", "transmitted orally for centuries"]}]
+- id: world_gingerbread
+  icons: [heart, wheat, sparkles]
+  title: "거울이 박힌 하트 과자, 크로아티아"
+  hook: "작은 거울이 붙은\n하트 과자"
+  sub: "크로아티아 북부의 생강 과자"
+  intro: "먹는 과자에 글귀와 작은 거울을 붙여 선물하는 곳이 있습니다."
+  why: "중세 유럽 수도원에서 시작한 과자가 크로아티아에서 장인의 기술이 됐습니다. 지금은 나라를 떠올리게 하는 상징입니다."
+  points:
+    - {h: "재료는 단순하게", t: "밀가루·설탕·물·베이킹 소다에 향신료를 넣습니다."}
+    - {h: "틀에 찍어 굽기", t: "굽고 말린 뒤 먹을 수 있는 색을 칠합니다."}
+    - {h: "가장 흔한 모양은 하트", t: "그림과 거울, 짧은 글로 꾸밉니다."}
+    - {h: "결혼 선물로도", t: "신랑 신부의 이름과 날짜를 적습니다."}
+  caution: ["장인마다 꾸미는 방식이 다릅니다", "거울 같은 장식은 먹는 부분이 아닙니다", "2010년 유네스코 목록에 올랐습니다"]
+  action: "다음 선물에는 짧은 손글씨 한 줄을 함께 넣어 보세요."
+  summary: ["수도원에서 온 과자", "대표 모양은 하트", "이름과 날짜를 적는 선물"]
+  tags: ["크로아티아", "전통과자", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 크로아티아 진저브레드", url: "https://ich.unesco.org/en/RL/gingerbread-craft-from-northern-croatia-00356", quotes: ["in certain European monasteries during the Middle Ages", "pictures, small mirrors and verses or messages", "The gingerbread heart is the most common motif"]}]

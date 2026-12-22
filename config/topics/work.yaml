@@ -98,3 +98,122 @@
   summary: ["수정 취소: git restore", "스테이징 취소: --staged", "실행 전 git diff"]
   tags: ["Git", "개발자", "업무팁"]
   sources: [{title: "Git 공식 문서: git-restore", url: "https://git-scm.com/docs/git-restore", quotes: ["--staged", "Restore working tree files"]}]
+- id: work_freeze
+  icons: [table-2, pin, eye]
+  title: "엑셀 제목 줄, 틀 고정으로 붙잡아 두기"
+  hook: "스크롤만 내리면\n사라지는 제목 줄"
+  sub: "엑셀 틀 고정 한 번이면 됩니다"
+  intro: "긴 표를 내려 보다가 이 칸이 무슨 항목인지 몰라 다시 올라간 적 있나요?"
+  why: "틀 고정을 쓰면 표를 움직여도 정한 행과 열이 화면에 그대로 남습니다."
+  points:
+    - {h: "기준 칸 하나 고르기", t: "고정할 행의 아래, 열의 오른쪽 칸을 누릅니다."}
+    - {h: "보기 > 틀 고정", t: "고른 칸의 위쪽 행과 왼쪽 열이 고정됩니다."}
+    - {h: "앞의 두 열만 고정", t: "세 번째 열 전체를 고른 뒤 같은 메뉴를 누릅니다."}
+    - {h: "풀 때도 같은 자리", t: "보기 > 틀 고정 > 틀 고정 취소를 누릅니다."}
+  caution: ["엉뚱한 곳이 고정됐다면 취소하고 칸을 다시 고릅니다", "화면을 나눠 보고 싶을 때는 나누기 기능을 씁니다", "메뉴 이름은 버전에 따라 조금 다를 수 있습니다"]
+  action: "지금 쓰는 표에서 B2 칸을 누르고 틀 고정을 눌러 보세요."
+  summary: ["아래·오른쪽 칸 선택", "보기 > 틀 고정", "취소도 같은 메뉴"]
+  tags: ["엑셀", "업무효율", "직장인"]
+  sources: [{title: "Microsoft 지원: 틀 고정", url: "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns", quotes: ["Freeze Panes freezes the rows above and the columns left of the selected cell", "Select the third column"]}]
+- id: work_duplicates
+  icons: [table-2, search, circle-x]
+  title: "엑셀 중복, 지우기 전에 색부터 칠하기"
+  hook: "중복 제거 버튼,\n바로 누르지 마세요"
+  sub: "확인하고 지우는 두 단계"
+  intro: "명단에서 중복을 지웠는데 필요한 줄까지 사라진 적 있나요?"
+  why: "엑셀의 중복 제거는 데이터를 완전히 지웁니다. 먼저 표시해서 눈으로 확인하면 실수를 줄일 수 있습니다."
+  points:
+    - {h: "원본 복사해 두기", t: "다른 시트에 복사본을 먼저 만듭니다."}
+    - {h: "중복 값에 색칠", t: "홈 > 조건부 서식 > 셀 강조 규칙 > 중복 값"}
+    - {h: "확인한 뒤 제거", t: "데이터 > 중복된 항목 제거를 누릅니다."}
+    - {h: "비교할 열 고르기", t: "체크한 열을 기준으로 중복을 찾습니다."}
+  caution: ["이름만 같은 다른 사람이 있을 수 있으니 기준 열을 잘 고릅니다", "부분합이나 윤곽선은 먼저 없앱니다", "피벗 테이블의 값 영역은 색칠할 수 없습니다"]
+  action: "연습 삼아 명단 하나를 복사해 중복 값에 색만 칠해 보세요."
+  summary: ["복사본 먼저", "색으로 확인", "기준 열 골라 제거"]
+  tags: ["엑셀", "데이터정리", "직장인"]
+  sources: [{title: "Microsoft 지원: 중복 값 찾기와 제거", url: "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates", quotes: ["the duplicate data is permanently deleted", "move or copy the original data to another worksheet", "Remove any outlines or subtotals"]}]
+- id: work_dropdown
+  icons: [table-2, clipboard-list, check]
+  title: "제각각 입력되는 엑셀, 목록으로 막기"
+  hook: "완료, 완료됨, 끝\n모두 다르게 적는다면"
+  sub: "엑셀 드롭다운 목록 만들기"
+  intro: "여럿이 쓰는 표에 같은 뜻의 말이 제각각 적혀 집계가 안 된 적 있나요?"
+  why: "드롭다운 목록을 쓰면 정해 둔 항목 중에서 고르게 되어 입력이 빠르고 정확해집니다."
+  points:
+    - {h: "항목부터 적기", t: "다른 시트에 고를 말을 한 줄씩 적습니다."}
+    - {h: "Ctrl + T로 표 만들기", t: "항목을 더하거나 빼면 목록도 자동으로 바뀝니다."}
+    - {h: "데이터 유효성 검사", t: "데이터 탭에서 열고 제한 대상을 목록으로 고릅니다."}
+    - {h: "원본 범위 지정", t: "제목 줄은 빼고 항목만 선택합니다."}
+  caution: ["목록에 없는 값을 막으려면 오류 메시지 스타일을 중지로 둡니다", "메뉴가 눌리지 않으면 시트 보호나 공유 상태를 확인합니다", "이미 입력된 값은 따로 정리해야 합니다"]
+  action: "진행 상태 칸 하나에 대기·진행·완료 목록을 만들어 보세요."
+  summary: ["항목을 표로 만들기", "유효성 검사 > 목록", "막으려면 중지 스타일"]
+  tags: ["엑셀", "업무자동화", "직장인"]
+  sources: [{title: "Microsoft 지원: 드롭다운 목록", url: "https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list", quotes: ["Data entry is quicker and more accurate when you restrict values in a cell", "any drop-downs you based on that table will automatically update", "the worksheet might be protected or shared"]}]
+- id: work_snap
+  icons: [keyboard, briefcase, sparkles]
+  title: "창 두 개 나란히, 마우스 없이 Win+방향키"
+  hook: "창 크기 맞추느라\n끌고 당기고 있다면"
+  sub: "윈도우 창 정리 단축키"
+  intro: "자료와 문서를 나란히 두려고 창 모서리를 끌어 맞추고 있나요?"
+  why: "윈도우의 스냅 기능은 창을 화면 절반이나 모서리에 딱 맞게 놓아 줍니다."
+  points:
+    - {h: "Win + 왼쪽·오른쪽", t: "지금 창을 화면 한쪽 절반에 붙입니다."}
+    - {h: "남은 자리 고르기", t: "반대쪽에 뜨는 창 목록에서 하나를 누릅니다."}
+    - {h: "Win + Z", t: "여러 가지 배치 모양을 골라 씁니다."}
+    - {h: "가운데 선 끌기", t: "두 창의 크기가 함께 바뀝니다."}
+  caution: ["배치 모양은 화면 크기에 따라 다르게 보입니다", "Win+Z 배치는 윈도우 11 기준입니다", "반응이 없으면 설정의 멀티태스킹에서 스냅을 확인합니다"]
+  action: "지금 보는 창에서 Win+왼쪽 화살표를 한 번 눌러 보세요."
+  summary: ["Win+방향키로 절반", "Win+Z로 배치 선택", "가운데 선으로 크기 조절"]
+  tags: ["윈도우단축키", "업무효율", "직장인"]
+  sources: [{title: "Microsoft 지원: 창 맞추기", url: "https://support.microsoft.com/en-us/windows/experience/snap-your-windows", quotes: ["to Snap the app you are on", "you might see different predetermined layouts", "the adjoining windows will resize to fit alongside"]}]
+- id: work_snip
+  icons: [scissors, keyboard, file-text]
+  title: "화면 속 글자, 다시 치지 말고 캡처로 복사"
+  hook: "이미지 속 글자를\n따라 치고 있나요?"
+  sub: "윈도우 캡처 도구의 글자 복사"
+  intro: "오류 화면이나 사진 속 문장을 눈으로 보며 하나씩 옮겨 적은 적 있나요?"
+  why: "윈도우 캡처 도구에는 이미지에서 글자를 찾아 복사하는 기능이 들어 있습니다."
+  points:
+    - {h: "Win + Shift + S", t: "필요한 부분만 끌어서 캡처합니다."}
+    - {h: "캡처 도구에서 열기", t: "캡처한 뒤 뜨는 알림을 누릅니다."}
+    - {h: "텍스트 작업 누르기", t: "글자를 골라 복사하거나 모두 복사합니다."}
+    - {h: "표로 복사", t: "행과 열을 살려 엑셀에 붙일 수 있습니다."}
+  caution: ["숫자와 비슷한 글자는 잘못 읽힐 수 있으니 꼭 대조합니다", "공유하기 전에 이메일과 전화번호가 보이는지 확인합니다", "버전에 따라 일부 기능이 없을 수 있습니다"]
+  action: "지금 화면의 아무 문장이나 캡처해 글자를 복사해 보세요."
+  summary: ["Win+Shift+S로 캡처", "텍스트 작업으로 복사", "숫자는 다시 대조"]
+  tags: ["윈도우", "캡처도구", "직장인"]
+  sources: [{title: "Microsoft 지원: 캡처 도구", url: "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots", quotes: ["To copy rows and columns of data as a table", "uses optical character recognition (OCR) to find text in your snip", "To hide email addresses and phone numbers"]}]
+- id: work_tail
+  icons: [terminal, server, file-text]
+  title: "로그가 멈춘 것 같다면 tail -F"
+  hook: "tail -f로 보던 로그,\n갑자기 조용하다면"
+  sub: "로그 파일이 바뀌어도 따라가는 옵션"
+  intro: "서버 로그를 지켜보는데 어느 순간부터 새 줄이 안 올라온 적 있나요?"
+  why: "tail -f는 이름이 바뀐 옛 파일을 계속 따라갑니다. 로그가 새 파일로 교체되면 새 내용이 안 보일 수 있습니다."
+  points:
+    - {h: "tail 파일명", t: "마지막 10줄을 보여 줍니다."}
+    - {h: "tail -n 100 파일명", t: "마지막 100줄로 늘려 봅니다."}
+    - {h: "tail -f 파일명", t: "파일에 추가되는 내용을 이어서 봅니다."}
+    - {h: "tail -F 파일명", t: "파일이 교체돼도 같은 이름을 다시 따라갑니다."}
+  caution: ["조용하다고 늘 문제는 아니니 서비스 상태도 함께 봅니다", "끝낼 때는 Ctrl+C를 누릅니다", "GNU tail 기준이며 다른 운영체제는 옵션이 다를 수 있습니다"]
+  action: "개발 서버에서 -f 대신 -F로 로그를 열어 보세요."
+  summary: ["-n으로 줄 수 조절", "-f는 열린 파일을 추적", "-F는 이름을 추적"]
+  tags: ["리눅스", "로그확인", "개발자"]
+  sources: [{title: "Linux man-pages: tail(1)", url: "https://man7.org/linux/man-pages/man1/tail.1.html", quotes: ["Print the last 10 lines of each FILE to standard output", "output appended data as the file grows", "tail will continue to track its end", "This default behavior is not desirable when you really want to track the actual name of the file"]}]
+- id: work_gitstash
+  icons: [git-branch, folder-open, terminal]
+  title: "하던 작업 잠시 치우기, git stash"
+  hook: "급한 수정 요청,\n하던 코드는 어쩌죠?"
+  sub: "커밋 없이 잠깐 넣어 두는 방법"
+  intro: "작업 중에 급한 버그 요청이 와서 어정쩡한 커밋을 남긴 적 있나요?"
+  why: "git stash는 수정 내용을 따로 보관하고 작업 폴더를 마지막 커밋 상태로 되돌립니다."
+  points:
+    - {h: "git stash push -m \"메모\"", t: "무엇을 넣었는지 메모와 함께 보관합니다."}
+    - {h: "git stash list", t: "보관한 목록을 확인합니다."}
+    - {h: "git stash pop", t: "가장 최근 것을 꺼내고 목록에서 지웁니다."}
+    - {h: "git stash apply", t: "꺼내되 목록에는 남겨 둡니다."}
+  caution: ["새로 만든 파일까지 넣으려면 -u를 붙입니다", "꺼낼 때 충돌이 나면 목록에서 지워지지 않으니 직접 정리합니다", "오래 둘 작업은 브랜치에 커밋하는 편이 낫습니다"]
+  action: "연습용 저장소에서 한 줄 고치고 stash와 pop을 해 보세요."
+  summary: ["push -m으로 보관", "list로 확인", "pop은 꺼내고 삭제"]
+  tags: ["Git", "개발자", "업무팁"]
+  sources: [{title: "Git 공식 문서: git-stash", url: "https://git-scm.com/docs/git-stash", quotes: ["reverts the working directory to match the HEAD commit", "Applying the state can fail with conflicts; in this case, it is not removed from the stash list", "do not remove the state from the stash list"]}]
