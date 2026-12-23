@@ -248,6 +248,9 @@ state 브랜치  history.json (최근 120일)
    - 키는 **결제를 연결하지 않은 무료 전용 Google Cloud 프로젝트**에서 만든다. 한도와 등급은 키가 아니라 프로젝트 단위이고, 결제를 연결하면 무료 등급에서 유료 등급으로 바뀐다. 코드는 결제 여부를 알 수 없다. `gemini-3.8-flash`의 유료 단가는 2027-01-01부터 두 배다(무료 등급에는 해당 없음).
    - 테스트 `python -m pytest -q` 82개 통과(3개 추가, 가짜 응답). 실제 Gemini 호출은 확인하지 못함(키 없음).
    - 근거: [가격](https://aistudio.google.com/docs/pricing)·[지원 종료](https://aistudio.google.com/docs/deprecations)·[한도](https://aistudio.google.com/docs/rate-limits)·[결제](https://aistudio.google.com/docs/billing) (2026-12-23 확인)
+2. **공통 실행 요약 JSON**: `today`가 끝나면 `output/run-summary.json`과 로그 한 줄(`RUN_SUMMARY_JSON=`)을 남김. 자동화 네 곳이 같은 형식을 씀 ([형식](docs/RUN_SUMMARY_SCHEMA.md), `haru/run_summary.py`, `haru/__main__.py`).
+   - 결과, 요청한 모델과 실제 모델, 대체 여부만 담음. 게시 글, 오류 문구, 토큰은 넣지 않음. 게시 동작과 종료 코드는 그대로.
+   - 테스트 `python -m pytest -q` 115개 통과(33개 추가). 실제 Actions 실행은 확인하지 못함.
 
 ### 남은 일
 
