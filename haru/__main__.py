@@ -3,7 +3,7 @@ import argparse, os, sys, json, getpass, subprocess
 from collections import Counter
 from datetime import date, timedelta
 from difflib import SequenceMatcher
-from . import facebook, pipeline, render, topics, video, worldbank, writer
+from . import facebook, pipeline, render, run_summary, topics, video, worldbank, writer
 from .core import ROOT, State, cfg, load_env, log, mask, now
 
 
@@ -13,6 +13,30 @@ def emit(r: dict) -> None:
     if p := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(p, "a", encoding="utf8") as f:
             f.write(text.replace("\n", "  \n") + "\n")
+
+
+OUTCOME = {"PUBLISHED": "PASS", "DRY_RUN": "PASS", "TOO_EARLY": "PASS", "SCHEDULED": "PASS", "PREPARED": "PASS",
+           "FAILED": "FAIL"}   # 나머지(UNCERTAIN 등 게시 여부가 확실하지 않은 상태)는 PARTIAL
+
+
+def today_run(live: bool, ignore_window: bool, day: date | None, only: str | None) -> dict:
+    """오늘 실행 + 공통 실행 요약 1개 (docs/RUN_SUMMARY_SCHEMA.md). 결과와 예외는 그대로 돌려준다."""
+    with run_summary.recording(ROOT / "output" / "run-summary.json", "haru-discovery", "daily-facebook") as facts:
+        writer.LAST_CALL.clear()
+        try:
+            r = pipeline.run(live, ignore_window, day, only)
+        except pipeline.Hold:
+            facts.update(status="BLOCKED", error_code="hold")
+            raise
+        except facebook.FBError as e:
+            facts.update(status="BLOCKED" if e.kind in ("AUTH", "PERMISSION") else "FAIL", error_code=e.kind)
+            raise
+        finally:
+            facts["model"] = dict(writer.LAST_CALL)
+        facts["status"] = OUTCOME.get(r["status"], "PARTIAL")
+        if facts["status"] != "PASS":
+            facts["error_code"] = r["status"]
+        return r
 
 
 def page() -> facebook.Page:
@@ -72,7 +96,7 @@ def main() -> int:
                 log("PUBLISH_ENABLED 가 true 가 아니거나 DRY_RUN → 만들기만 합니다 (게시 안 함)")
             if live and (a.date or a.topic):
                 sys.exit("실제 게시에는 --date/--topic 을 쓸 수 없습니다")
-            r = pipeline.run(live, a.ignore_window, day, a.topic)
+            r = today_run(live, a.ignore_window, day, a.topic)
             emit(r)
             return 0 if r["status"] in ("PUBLISHED", "DRY_RUN", "TOO_EARLY") else 1
         if a.cmd in ("preview", "video"):
@@ -128,4 +152,5 @@ def main() -> int:
         return 1
 
 
-sys.exit(main())
+if __name__ == "__main__":
+    sys.exit(main())
