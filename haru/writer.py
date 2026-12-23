@@ -4,6 +4,8 @@ import os, random, re, json
 import httpx
 from .core import cfg, log
 
+LAST_CALL: dict = {}   # 마지막 Gemini 호출 결과(모델 이름만, 프롬프트·키 없음)
+
 
 def gemini_intro(t: dict, recent: list[str]) -> str | None:
     g, key = cfg()["gemini"], os.environ.get("GEMINI_API_KEY")
@@ -12,22 +14,33 @@ def gemini_intro(t: dict, recent: list[str]) -> str | None:
     prompt = ("페이스북 생활 정보 글의 첫 문장을 한국어로 하나만 새로 써라. 독자가 겪을 법한 상황이나 질문, 15~60자. "
               "숫자·통계·새로운 사실·과장·이모지 금지. JSON {\"intro\":\"...\"} 만 출력.\n"
               f"주제: {t['title']}\n기존 문장: {t['intro']}\n최근 쓴 문장(비슷하면 안 됨): {recent[-10:]}")
-    try:
-        r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{g['model']}:generateContent",
-                       headers={"x-goog-api-key": key}, timeout=60,
-                       json={"contents": [{"parts": [{"text": prompt}]}],
-                             "generationConfig": {"responseMimeType": "application/json"}})   # temperature는 3.x에서 폐지
-        if r.status_code != 200:
-            log(f"Gemini {r.status_code} → 준비된 문장 사용 (유료 전환 없음)")
-            return None
-        data = r.json()
-        used = data.get("modelVersion") or "알 수 없음"   # 지원이 끝난 모델은 오류 없이 다른 모델로 넘어간다
-        log(f"Gemini 응답 모델: {used}" + ("" if used.startswith(g["model"]) else f" (설정은 {g['model']})"))
-        # 생각(thought) 조각은 빼고, 나뉜 답변은 이어 붙인다
-        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"] if not p.get("thought"))
-        s = json.loads(text)["intro"].strip()
-    except Exception as e:  # 보조 기능: 어떤 오류든 준비된 문장으로 계속
-        log(f"Gemini 실패({type(e).__name__}) → 준비된 문장 사용")
+    # 공식 가격표에서 무료 등급을 확인한 모델만 차례로 부른다. 모두 안 되면 준비된 문장을 쓴다
+    models = [g["model"], *g.get("fallback_models", [])][:g["max_calls"]]
+    s = None
+    for model in models:
+        used = None
+        try:
+            r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                           headers={"x-goog-api-key": key}, timeout=60,
+                           json={"contents": [{"parts": [{"text": prompt}]}],
+                                 "generationConfig": {"responseMimeType": "application/json"}})   # temperature는 3.x에서 폐지
+            if r.status_code == 200:
+                data = r.json()
+                used = data.get("modelVersion")   # 지원이 끝난 모델은 오류 없이 다른 모델로 넘어간다
+                # 생각(thought) 조각은 빼고, 나뉜 답변은 이어 붙인다
+                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"] if not p.get("thought"))
+                s = json.loads(text)["intro"].strip()
+            else:
+                log(f"Gemini {model} {r.status_code}")
+        except Exception as e:  # 보조 기능: 어떤 오류든 계속
+            log(f"Gemini {model} 실패({type(e).__name__})")
+        LAST_CALL.clear()
+        LAST_CALL.update(model_requested=g["model"], model_actual=used, fallback_used=model != g["model"], status="PASS" if s else "FAIL")
+        log("Gemini 결과: " + json.dumps(LAST_CALL))
+        if s:
+            break
+    if not s:
+        log("준비된 문장 사용 (유료 전환 없음)")
         return None
     bad = re.search(r"\d|충격|무조건|100%|[\U0001F300-\U0001FAFF]", s)
     return s if 12 <= len(s) <= 70 and not bad and s not in recent else None

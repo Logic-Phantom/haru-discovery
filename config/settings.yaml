@@ -3,7 +3,7 @@ categories: {life: "한장생활", work: "직장인 생존 매뉴얼", data: "�
 schedule: {publish_at: "07:00", publish_until: "23:00", max_wait_min: 40}
 selection: {window_days: 30, topic_cooldown_days: 60, history_keep_days: 120, max_attempts: 4}
 quality: {max_repairs: 2, min_font_px: 28, body_min: 250, body_max: 1100, title_max: 40, similar_cover_bits: 6}
-gemini: {enabled: true, model: "gemini-3.8-flash", max_calls: 2}   # 무료 등급 (2026-12-22 공식 가격표 확인)
+gemini: {enabled: true, model: "gemini-3.8-flash", fallback_models: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"], max_calls: 3}   # 모두 무료 등급 (2026-12-23 공식 가격표 확인). max_calls는 대체 모델까지 합한 수. 3.1은 2027-05-07 종료
 facebook: {version: "v26.0"}
 reel: {enabled: false, weekdays: [5]}   # 카드뉴스 검증 뒤 true. 0=월 … 5=토. 그날은 카드 대신 Reel 1개
 sources: {recheck_grace_days: 180, verified_on: "2026-12-02"}
