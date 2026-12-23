@@ -263,7 +263,19 @@ def test_gemini_intro_reads_3x_response(monkeypatch, capsys):
 
 @pytest.mark.parametrize("status,payload", [(429, {}), (500, {}), (200, {}), (200, {"candidates": [{"content": {"parts": [{"text": "x", "thought": True}]}}]})])
 def test_gemini_failure_uses_prepared_intro(monkeypatch, status, payload):
-    _gemini(monkeypatch, status, payload)
+    sent = _gemini(monkeypatch, status, payload)
     t = topics.candidates(DAY, [])[0]
     c = writer.compose(t, DAY.isoformat(), [])
     assert c["intro"] == t["intro"] and c["ai_written"] is False
+    assert [u.rsplit("/", 1)[-1].split(":")[0] for u, _ in sent] == ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+    assert writer.LAST_CALL["status"] == "FAIL" and writer.LAST_CALL["fallback_used"] is True
+
+
+@pytest.mark.parametrize("status", [429, 400, 500])
+def test_gemini_falls_back_to_next_free_model(monkeypatch, status):
+    intro = "냉장고 문을 열고 한참 서 있던 적 있으신가요?"
+    ok = {"modelVersion": "gemini-3.5-flash-lite", "candidates": [{"content": {"parts": [{"text": json.dumps({"intro": intro})}]}}]}
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(writer.httpx, "post", lambda url, **kw: httpx.Response(200, json=ok) if "3.5" in url else httpx.Response(status, json={}))
+    assert writer.gemini_intro({"title": "제목", "intro": "기존"}, []) == intro
+    assert writer.LAST_CALL == {"model_requested": "gemini-3.8-flash", "model_actual": "gemini-3.5-flash-lite", "fallback_used": True, "status": "PASS"}

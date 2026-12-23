@@ -195,7 +195,7 @@ state 브랜치  history.json (최근 120일)
 ## 9. 무료 한도
 
 - GitHub Actions: 공개 저장소는 무료. 하루 약 30분(대부분 대기).
-- Gemini: 하루 최대 1번 호출. 한도를 넘으면 준비된 문장을 쓰고 유료로 넘어가지 않습니다. 개인정보는 보내지 않습니다.
+- Gemini: 무료 모델 3개를 차례로, 한 번 실행에 최대 3번 호출. 모두 안 되면 준비된 문장을 쓰고 유료로 넘어가지 않습니다. 개인정보는 보내지 않습니다.
 - 세계은행 API: 키 없이 무료.
 
 ## 10. 문제가 생기면
@@ -240,6 +240,14 @@ state 브랜치  history.json (최근 120일)
    - 한도 초과·오류·빈 답이면 지금처럼 준비된 문장을 씀.
    - 테스트 `python -m pytest -q` 79개 통과(5개 추가, 가짜 응답). 실제 Gemini 호출은 확인하지 못함(키 없음).
    - 근거: [모델 지원 종료](https://ai.google.dev/gemini-api/docs/deprecations)·[가격](https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash)·[3.8 변경점](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.8) (2026-12-22 확인)
+
+### 2026-12-23
+
+1. **Gemini 무료 모델 차례로 부르기**: `gemini-3.8-flash` → `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite`(2027-05-07 종료 예정) → 준비된 문장. 모두 무료 등급 (`haru/writer.py`, `config/settings.yaml`).
+   - 한 번 실행에 모델마다 한 번, 최대 3번만 부름. 요청한 모델, 실제 모델, 대체 여부를 로그에 남김.
+   - 키는 **결제를 연결하지 않은 무료 전용 Google Cloud 프로젝트**에서 만든다. 한도와 등급은 키가 아니라 프로젝트 단위이고, 결제를 연결하면 무료 등급에서 유료 등급으로 바뀐다. 코드는 결제 여부를 알 수 없다. `gemini-3.8-flash`의 유료 단가는 2027-01-01부터 두 배다(무료 등급에는 해당 없음).
+   - 테스트 `python -m pytest -q` 82개 통과(3개 추가, 가짜 응답). 실제 Gemini 호출은 확인하지 못함(키 없음).
+   - 근거: [가격](https://aistudio.google.com/docs/pricing)·[지원 종료](https://aistudio.google.com/docs/deprecations)·[한도](https://aistudio.google.com/docs/rate-limits)·[결제](https://aistudio.google.com/docs/billing) (2026-12-23 확인)
 
 ### 남은 일
 
