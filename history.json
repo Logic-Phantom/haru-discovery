@@ -2168,7 +2168,7 @@
  },
  {
   "date": "2027-01-21",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "work",
   "topic_id": "work_freeze",
   "title": "엑셀 제목 줄, 틀 고정으로 붙잡아 두기",
@@ -2205,11 +2205,12 @@
    "dog": 3,
    "world": 2
   },
-  "seconds": 10.7
+  "seconds": 10.7,
+  "marked_at": "2026-12-28T14:16:17+09:00"
  },
  {
   "date": "2027-01-22",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "world",
   "topic_id": "world_icepool",
   "title": "추운 나라의 야외 수영장, 아이슬란드",
@@ -2247,11 +2248,12 @@
    "dog": 3,
    "world": 2
   },
-  "seconds": 13.7
+  "seconds": 13.7,
+  "marked_at": "2026-12-28T14:16:18+09:00"
  },
  {
   "date": "2027-01-23",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "data",
   "topic_id": "data_fertility_asia",
   "title": "합계출산율, 아시아 여섯 나라 비교",
@@ -2287,11 +2289,12 @@
    "dog": 3,
    "world": 1
   },
-  "seconds": 23.1
+  "seconds": 23.1,
+  "marked_at": "2026-12-28T14:16:19+09:00"
  },
  {
   "date": "2027-01-24",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "world",
   "topic_id": "world_truffle",
   "title": "땅속 버섯을 찾는 강아지, 이탈리아 트러플",
@@ -2329,11 +2332,12 @@
    "dog": 3,
    "world": 1
   },
-  "seconds": 11.6
+  "seconds": 11.6,
+  "marked_at": "2026-12-28T14:16:20+09:00"
  },
  {
   "date": "2027-01-25",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "dog",
   "topic_id": "dog_bath",
   "title": "강아지 목욕, 빗질이 먼저입니다",
@@ -2372,11 +2376,12 @@
    "dog": 3,
    "world": 0
   },
-  "seconds": 10.4
+  "seconds": 10.4,
+  "marked_at": "2026-12-28T14:16:20+09:00"
  },
  {
   "date": "2027-01-26",
-  "status": "PREPARED",
+  "status": "SCHEDULED",
   "category": "data",
   "topic_id": "data_unemp_trend",
   "title": "한국 실업률, 2014년과 2025년",
@@ -2412,7 +2417,8 @@
    "dog": 2,
    "world": 0
   },
-  "seconds": 31.7
+  "seconds": 31.7,
+  "marked_at": "2026-12-28T14:16:21+09:00"
  },
  {
   "date": "2027-01-27",
