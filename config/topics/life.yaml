@@ -218,3 +218,111 @@
   summary: ["15자 이상", "무작위 낱말 조합", "이메일 먼저, 2단계 인증까지"]
   tags: ["비밀번호", "계정보안", "생활안전"]
   sources: [{title: "미국 연방거래위원회(FTC)", url: "https://consumer.ftc.gov/articles/creating-strong-passwords-and-other-ways-protect-your-accounts", quotes: ["aim for at least 15 characters", "consists of random words", "password reset links often go to your email inbox"]}]
+- id: life_washchicken
+  verified_on: "2026-12-28"
+  icons: [droplets, utensils, thermometer]
+  title: "생닭, 씻지 말고 바로 익히세요"
+  hook: "생닭부터 물에\n헹구고 있다면"
+  sub: "씻을수록 균이 퍼질 수 있습니다"
+  intro: "닭 요리를 할 때 습관처럼 흐르는 물에 먼저 헹구나요?"
+  why: "생고기를 씻으면 균이 물과 함께 싱크대와 조리대로 튈 수 있습니다. 고기의 균은 충분히 익힐 때 죽습니다."
+  points:
+    - {h: "씻지 않고 냄비로", t: "포장에서 꺼내 바로 조리합니다."}
+    - {h: "속까지 약 74℃", t: "가장 두꺼운 곳의 온도로 확인합니다."}
+    - {h: "만진 손은 비누로 20초", t: "포장지를 만진 뒤에도 씻습니다."}
+    - {h: "싱크대는 세제로", t: "뜨거운 비눗물로 닦고 말립니다."}
+  caution: ["이미 씻었다면 싱크대와 주변까지 닦고 소독합니다", "소금물이나 식초로 씻어도 균이 퍼질 위험은 같습니다", "온도는 원문의 화씨 165도를 바꾼 값입니다"]
+  action: "다음 닭 요리 때는 헹구는 단계를 한 번 빼 보세요."
+  summary: ["생닭은 씻지 않기", "속까지 약 74℃로 익히기", "손과 싱크대를 비누로"]
+  tags: ["생닭", "주방위생", "식품안전"]
+  sources: [{title: "미국 농무부 식품안전검사국(FSIS): 식재료 씻기", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food", quotes: ["washing raw poultry, beef, pork, lamb or veal before cooking it is not recommended", "some bacteria can be splashed on the surfaces of your kitchen", "saltwater, vinegar or lemon juice"]}, {title: "미국 농무부 식품안전검사국(FSIS): 남은 음식", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety", quotes: ["Cook all poultry to an internal temperature of 165"]}]
+- id: life_coolsoup
+  verified_on: "2026-12-28"
+  icons: [soup, refrigerator, clock]
+  title: "남은 국, 큰 냄비째 식히면 늦습니다"
+  hook: "국 한 냄비,\n식탁에서 식히나요?"
+  sub: "작은 그릇에 나눠 빨리 식히기"
+  intro: "끓인 국을 냄비째 두고 다 식을 때까지 기다리고 있나요?"
+  why: "큰 냄비는 천천히 식어서 그사이 균이 늘기 쉽습니다. 얕은 그릇에 나누면 훨씬 빨리 식습니다."
+  points:
+    - {h: "작은 통에 나누기", t: "얕은 그릇 여러 개에 덜어 담습니다."}
+    - {h: "따뜻해도 냉장고로", t: "뜨거운 음식도 바로 넣을 수 있습니다."}
+    - {h: "조리 뒤 2시간 안에", t: "상온에 2시간 넘게 둔 음식은 버립니다."}
+    - {h: "냉장 3~4일, 냉동 3~4개월", t: "먹을 날이 멀면 처음부터 얼립니다."}
+  caution: ["큰 고깃덩어리도 작게 잘라야 빨리 식습니다", "뚜껑을 덮거나 밀폐 용기에 담습니다", "오래 얼리면 안전해도 맛과 수분이 줄어듭니다"]
+  action: "오늘 저녁 남은 국은 통 두 개에 나눠 담아 보세요."
+  summary: ["큰 냄비째 두지 않기", "얕은 그릇에 나누기", "냉장은 3~4일까지"]
+  tags: ["남은음식", "식품보관", "살림정보"]
+  sources: [{title: "미국 농무부 식품안전검사국(FSIS)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety", quotes: ["divide the pot of soup into smaller containers so it will cool quickly", "Hot food can be placed directly in the refrigerator", "in the refrigerator for 3 to 4 days or frozen for 3 to 4 months"]}]
+- id: life_produce
+  verified_on: "2026-12-28"
+  icons: [grape, droplets, sparkles]
+  title: "과일은 깎기 전에 먼저 씻으세요"
+  hook: "껍질 벗길 과일도\n씻어야 할까요?"
+  sub: "칼이 껍질의 흙을 속으로 옮깁니다"
+  intro: "어차피 깎아 먹을 과일이라 씻지 않고 칼부터 댄 적 있나요?"
+  why: "겉에 묻은 흙과 균이 칼을 타고 과육으로 옮겨 갈 수 있습니다. 그래서 껍질을 벗기기 전에 씻습니다."
+  points:
+    - {h: "깎기 전에 씻기", t: "껍질을 버리는 과일도 똑같이 합니다."}
+    - {h: "흐르는 물에 문지르기", t: "비누나 전용 세제는 필요 없습니다."}
+    - {h: "단단하면 솔로", t: "멜론과 오이는 깨끗한 채소용 솔로 닦습니다."}
+    - {h: "마른 수건으로 닦기", t: "남아 있는 균을 더 줄여 줍니다."}
+  caution: ["멍들거나 상한 부분은 먼저 잘라 냅니다", "양배추와 상추는 가장 바깥 잎을 떼어 냅니다", "손질하기 전과 뒤에 손을 20초 씻습니다"]
+  action: "주방에 채소용 솔 하나를 따로 정해 두세요."
+  summary: ["깎기 전에 씻기", "세제 없이 흐르는 물", "물기까지 닦기"]
+  tags: ["과일세척", "주방위생", "생활정보"]
+  sources: [{title: "미국 식품의약국(FDA)", url: "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables", quotes: ["Rinse produce BEFORE you peel it", "no need to use soap or a produce wash", "Use a clean vegetable brush to scrub firm produce", "Dry produce with a clean cloth or paper towel"]}]
+- id: life_poweroutage
+  verified_on: "2026-12-28"
+  icons: [refrigerator, clock, door-closed]
+  title: "정전된 냉장고, 문을 닫아 두면 4시간"
+  hook: "갑자기 정전,\n냉장고를 열어 볼까요?"
+  sub: "문을 여는 순간 시간이 줄어듭니다"
+  intro: "전기가 나가면 음식이 걱정돼 냉장고부터 열어 보게 되나요?"
+  why: "냉장고는 문을 열지 않으면 약 4시간 동안 찬 기운을 지킵니다. 가득 찬 냉동실은 약 48시간입니다."
+  points:
+    - {h: "문은 닫아 두기", t: "꼭 필요할 때만 짧게 엽니다."}
+    - {h: "냉장은 약 4시간", t: "넘길 것 같으면 아이스박스를 준비합니다."}
+    - {h: "냉동은 가득 차면 48시간", t: "절반만 찼다면 24시간으로 봅니다."}
+    - {h: "얼음 결정이 기준", t: "얼음이 남은 냉동식품은 다시 얼릴 수 있습니다."}
+  caution: ["모양과 냄새만으로 안전을 판단하지 않습니다", "상온에 2시간 넘게 있던 상하기 쉬운 음식은 버립니다", "냉동실 음식은 한데 모아 두면 더 오래 찹니다"]
+  action: "물병 하나를 얼려 두면 정전 때 얼음팩으로 쓸 수 있습니다."
+  summary: ["문 열지 않기", "냉장 4시간·냉동 48시간", "얼음이 남았는지 보기"]
+  tags: ["정전대비", "냉장고", "생활안전"]
+  sources: [{title: "미국 식품의약국(FDA)", url: "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods", quotes: ["cold for about 4 hours", "48 hours", "24 hours if it is half full", "rely on appearance or odor"]}]
+- id: life_oldphone
+  verified_on: "2026-12-28"
+  icons: [smartphone, shield-check, circle-x]
+  title: "중고폰 팔기 전, 이 순서로 비우세요"
+  hook: "쓰던 휴대폰,\n그냥 넘기면 안 됩니다"
+  sub: "팔기 전에 할 네 가지"
+  intro: "서랍 속 옛 휴대폰을 팔거나 물려주려고 한 적 있나요?"
+  why: "휴대폰에는 연락처와 문자, 사진, 검색 기록이 남아 있습니다. 넘기기 전에 직접 지워야 합니다."
+  points:
+    - {h: "백업 먼저", t: "새 휴대폰으로 옮길 자료를 남깁니다."}
+    - {h: "유심과 SD카드 빼기", t: "안 쓸 유심은 잘라서 버립니다."}
+    - {h: "초기화하기", t: "설정에서 모든 데이터를 지웁니다."}
+    - {h: "번호가 바뀌면 알리기", t: "본인 확인에 쓰는 계정의 번호를 고칩니다."}
+  caution: ["초기화하면 되돌릴 수 없으니 백업을 먼저 확인합니다", "인증 앱을 쓴다면 새 휴대폰으로 먼저 옮깁니다", "물려주거나 재활용할 때도 똑같이 합니다"]
+  action: "서랍 속 옛 휴대폰에 유심이 남아 있는지 확인해 보세요."
+  summary: ["백업 → 유심 → 초기화", "SD카드도 빼기", "바뀐 번호는 계정에 반영"]
+  tags: ["중고폰", "개인정보보호", "생활정보"]
+  sources: [{title: "미국 연방거래위원회(FTC)", url: "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone", quotes: ["back up your phone so you have a copy of your information", "Remove the SIM card", "photos, videos, search history, and browsing history", "update the number on file with any accounts"]}]
+- id: life_cuttingboard
+  verified_on: "2026-12-28"
+  icons: [utensils, leaf, sparkles]
+  title: "도마, 하나로 다 쓰고 있다면"
+  hook: "고기 썬 도마에\n채소를 올렸다면"
+  sub: "도마는 두 개로 나눠 쓰기"
+  intro: "도마 하나로 고기도 썰고 샐러드 채소도 써나요?"
+  why: "날고기의 균이 익히지 않고 먹는 음식으로 옮겨 갈 수 있습니다. 도마를 나누면 이 길이 끊깁니다."
+  points:
+    - {h: "하나는 채소와 빵", t: "익히지 않고 먹는 음식에만 씁니다."}
+    - {h: "하나는 고기와 생선", t: "날것 전용으로 정해 둡니다."}
+    - {h: "쓸 때마다 뜨거운 비눗물", t: "헹군 뒤 세워서 말립니다."}
+    - {h: "깊은 홈이 생기면 교체", t: "씻기 어려운 칼자국이 기준입니다."}
+  caution: ["나무든 플라스틱이든 오래 쓰면 닳습니다", "표면이 매끈한 도마가 나무보다 씻기 쉽습니다", "소독제를 쓰면 깨끗한 물로 헹굽니다"]
+  action: "지금 쓰는 도마에 손톱이 걸리는 홈이 있는지 만져 보세요."
+  summary: ["채소용과 고기용 나누기", "매번 뜨거운 비눗물", "홈이 깊으면 바꾸기"]
+  tags: ["도마", "주방위생", "살림정보"]
+  sources: [{title: "미국 농무부 식품안전검사국(FSIS)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards", quotes: ["consider using one cutting board for fresh produce and bread and a separate one for raw meat", "washing them with hot, soapy water after each use", "develop hard-to-clean grooves, they should be discarded", "Nonporous surfaces are easier to clean than wood"]}]
