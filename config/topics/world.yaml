@@ -236,3 +236,111 @@
   summary: ["수도원에서 온 과자", "대표 모양은 하트", "이름과 날짜를 적는 선물"]
   tags: ["크로아티아", "전통과자", "세계문화"]
   sources: [{title: "유네스코 인류무형문화유산: 크로아티아 진저브레드", url: "https://ich.unesco.org/en/RL/gingerbread-craft-from-northern-croatia-00356", quotes: ["in certain European monasteries during the Middle Ages", "pictures, small mirrors and verses or messages", "The gingerbread heart is the most common motif"]}]
+- id: world_terere
+  verified_on: "2026-12-28"
+  icons: [coffee, leaf, users]
+  title: "차를 찬물에 타 마시는 나라, 파라과이"
+  hook: "뜨거운 물 없이\n마시는 차가 있다"
+  sub: "약초를 빻아 넣는 테레레"
+  intro: "차는 뜨거운 물에 우려야 한다고 생각하고 있나요?"
+  why: "파라과이에서는 빻은 약초를 찬물에 섞어 마십니다. 함께 앉아 마시는 시간이 이 문화의 중심입니다."
+  points:
+    - {h: "약초를 절구에 빻기", t: "포아 냐나라고 부르는 약초입니다."}
+    - {h: "찬물에 섞기", t: "주전자나 보온병에 담습니다."}
+    - {h: "마테 잎을 채운 잔", t: "잔에 부어 빨대 봄비야로 마십니다."}
+    - {h: "집안에서 배우기", t: "약초 지식은 가족에게서 이어집니다."}
+  caution: ["약초의 효능은 전해 오는 지혜이며 치료를 대신하지 않습니다", "약 16세기부터 가정에서 이어졌다고 합니다", "2020년 유네스코 목록에 올랐습니다"]
+  action: "오늘은 차 한 잔을 혼자 말고 둘이서 천천히 마셔 보세요."
+  summary: ["찬물로 마시는 차", "약초와 마테 잎", "함께 앉는 시간"]
+  tags: ["파라과이", "차문화", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 파라과이 테레레", url: "https://ich.unesco.org/en/RL/practices-and-traditional-knowledge-of-terere-in-the-culture-of-pohapenang-guarani-ancestral-drink-in-paraguay-01603", quotes: ["cold water is mixed with", "It is served in a glass pre-filled with yerba mate", "since approximately the sixteenth century"]}]
+- id: world_ceebujen
+  verified_on: "2026-12-28"
+  icons: [fish, utensils, users]
+  title: "손님을 아끼는 만큼 좋은 생선, 세네갈"
+  hook: "생선을 보면\n마음을 안다는 밥상"
+  sub: "세네갈의 생선 밥 체부젠"
+  intro: "귀한 손님이 오면 상차림이 달라지는 것은 우리만의 일일까요?"
+  why: "세네갈 생루이섬 어촌에서 시작한 생선 밥입니다. 행사와 손님을 아끼는 마음에 따라 재료가 달라집니다."
+  points:
+    - {h: "생선과 부순 쌀", t: "말린 생선과 조개도 들어갑니다."}
+    - {h: "제철 채소 듬뿍", t: "당근, 가지, 양배추, 고구마를 넣습니다."}
+    - {h: "집에서는 손으로", t: "식당에서는 숟가락이나 포크를 씁니다."}
+    - {h: "그릇은 왼손으로", t: "밥알을 흘리지 않는 것이 예절입니다."}
+  caution: ["지역마다 조리법이 다릅니다", "무릎을 세우고 앉는 것은 예절에 어긋납니다", "2021년 유네스코 목록에 올랐습니다"]
+  action: "우리 집에서 손님이 올 때만 하는 음식은 무엇인지 이야기해 보세요."
+  summary: ["어촌에서 온 생선 밥", "재료에 담긴 마음", "왼손으로 잡는 그릇"]
+  tags: ["세네갈", "세계음식", "식사예절"]
+  sources: [{title: "유네스코 인류무형문화유산: 세네갈 체부젠", url: "https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748", quotes: ["originated in the fishing communities on the Island of Saint-Louis", "the degree of affection one has for the guest", "the bowl must be held with the left hand"]}]
+- id: world_oshpalav
+  verified_on: "2026-12-28"
+  icons: [soup, users, heart]
+  title: "밥 한 끼 얻어먹으면 40일 존경, 타지키스탄"
+  hook: "밥을 얻어먹으면\n40일을 존경하라"
+  sub: "음식의 왕, 오시 팔라브"
+  intro: "밥 한 번 먹자는 말에 정이 담겨 있다고 느낀 적 있나요?"
+  why: "타지키스탄 사람들은 이 볶음밥을 음식의 왕이라 부릅니다. 함께 먹지 않으면 아는 사이가 아니라는 말도 있습니다."
+  points:
+    - {h: "쌀·고기·채소·향신료", t: "종류가 200가지에 이릅니다."}
+    - {h: "노래하며 짓는 밥", t: "집이나 찻집에 모여 함께 만듭니다."}
+    - {h: "평일에도 잔칫날에도", t: "서로 다른 사람들을 한자리에 모읍니다."}
+    - {h: "제자가 차리는 저녁", t: "다 배우면 스승과 손님을 대접합니다."}
+  caution: ["집과 지역마다 재료가 다릅니다", "제자는 독립의 뜻으로 조리용 뜰채를 받습니다", "2016년 유네스코 목록에 올랐습니다"]
+  action: "고마웠던 사람에게 이번 주에 밥 한 끼를 청해 보세요."
+  summary: ["음식의 왕", "200가지 볶음밥", "한 끼로 맺는 사이"]
+  tags: ["타지키스탄", "세계음식", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 타지키스탄 오시 팔라브", url: "https://ich.unesco.org/en/RL/oshi-palav-a-traditional-meal-and-its-social-and-cultural-contexts-in-tajikistan-01191", quotes: ["up to 200 varieties of the dish exist", "you must respect them for 40 years", "the apprentice hosts a dinner for the trainer and guests"]}]
+- id: world_toquilla
+  verified_on: "2026-12-28"
+  icons: [sun, leaf, clock]
+  title: "모자 하나에 여덟 달, 에콰도르"
+  hook: "모자 하나를\n여덟 달 동안 짠다"
+  sub: "야자 잎으로 짜는 토키야 모자"
+  intro: "여름에 쓰는 밀짚모자 하나, 만드는 데 얼마나 걸릴까요?"
+  why: "에콰도르 해안의 야자에서 얻은 실로 모자를 짭니다. 빠르면 하루, 가장 고운 모자는 여덟 달이 걸립니다."
+  points:
+    - {h: "줄기를 거두기", t: "푸른 껍질에서 섬유를 떼어 냅니다."}
+    - {h: "삶고 말리기", t: "초록 물을 빼고 희게 만듭니다."}
+    - {h: "머리부터 챙까지", t: "손으로 한 줄씩 짜 나갑니다."}
+    - {h: "씻고 다려 마무리", t: "틀에 넣어 모양을 잡습니다."}
+  caution: ["아주 고운 모자는 알맞은 날씨에서만 짤 수 있습니다", "아이들은 집에서 보고 따라 하며 배웁니다", "2012년 유네스코 목록에 올랐습니다"]
+  action: "집에 있는 모자나 바구니의 짜임을 가까이서 들여다보세요."
+  summary: ["야자 섬유로 짠 모자", "하루에서 여덟 달까지", "집에서 이어지는 기술"]
+  tags: ["에콰도르", "전통공예", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 에콰도르 토키야 모자", url: "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729", quotes: ["Weaving a hat can take from one day to eight months", "extra fine hats that require specific climatic conditions", "through observation and imitation"]}]
+- id: world_chinatea
+  verified_on: "2026-12-28"
+  icons: [leaf, coffee, users]
+  title: "차 종류가 2,000가지, 중국의 찻자리"
+  hook: "차 한 잔에도\n여섯 갈래가 있다"
+  sub: "손님을 맞는 중국의 차 문화"
+  intro: "녹차와 홍차 말고 아는 차 이름이 몇 가지나 되나요?"
+  why: "중국에서는 찻잎을 다루는 방법에 따라 차를 여섯 갈래로 나눕니다. 꽃차까지 더하면 2,000가지가 넘습니다."
+  points:
+    - {h: "여섯 갈래", t: "녹차, 황차, 흑차, 백차, 우롱차, 홍차입니다."}
+    - {h: "집에서도 일터에서도", t: "찻집과 식당, 절에서도 마십니다."}
+    - {h: "손님에게 먼저 차", t: "이웃과 가까워지는 방법입니다."}
+    - {h: "혼례에도 오르는 차", t: "중요한 의식에 빠지지 않습니다."}
+  caution: ["영어의 블랙 티는 우리가 말하는 홍차입니다", "차에도 카페인이 있어 늦은 밤에는 줄입니다", "2022년 유네스코 목록에 올랐습니다"]
+  action: "오늘 손님이나 동료에게 차 한 잔을 먼저 권해 보세요."
+  summary: ["여섯 갈래의 차", "2,000가지가 넘는 종류", "사람을 잇는 한 잔"]
+  tags: ["중국차", "차문화", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 중국 전통 제다 기술", url: "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884", quotes: ["green, yellow, dark, white, oolong and black teas", "over 2,000 tea products", "The practice of greeting guests and building relationships"]}]
+- id: world_watchmaking
+  verified_on: "2026-12-28"
+  icons: [clock, wrench, building-2]
+  title: "온 가족이 시계를 만들던 산골, 쥐라"
+  hook: "시계가 마을의\n모습까지 바꿨다"
+  sub: "스위스와 프랑스의 시계 장인"
+  intro: "손목시계 속 작은 톱니바퀴를 들여다본 적 있나요?"
+  why: "스위스와 프랑스에 걸친 쥐라 지역에서는 온 가족이 시계를 만들었습니다. 그 일이 건물과 거리 모습까지 바꿨습니다."
+  points:
+    - {h: "시계만이 아니다", t: "오르골과 움직이는 인형도 만듭니다."}
+    - {h: "숨은 기계 장치", t: "일부러 속이 보이게 만들기도 합니다."}
+    - {h: "학교에서 온라인까지", t: "요즘은 블로그와 영상으로도 나눕니다."}
+    - {h: "시간을 지키는 마음", t: "끈기와 정확함을 소중히 여깁니다."}
+  caution: ["과학과 예술, 기술이 함께 필요한 일입니다", "쥐라에서는 지금도 장인과 회사가 활발히 일합니다", "2020년 유네스코 목록에 올랐습니다"]
+  action: "집에 멈춘 태엽 시계가 있다면 한번 감아 보세요."
+  summary: ["가족이 함께한 시계 일", "오르골과 자동 인형까지", "마을을 바꾼 기술"]
+  tags: ["스위스", "시계장인", "세계문화"]
+  sources: [{title: "유네스코 인류무형문화유산: 기계식 시계 제작", url: "https://ich.unesco.org/en/RL/craftsmanship-of-mechanical-watchmaking-and-art-mechanics-01560", quotes: ["entire families were involved in the practice", "music boxes and songbirds", "shaped the architecture, urban landscape"]}]

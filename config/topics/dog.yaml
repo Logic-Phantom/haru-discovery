@@ -219,3 +219,111 @@
   summary: ["빗질 → 물 → 샴푸", "얼굴은 젖은 수건", "큰 수건으로 충분히 말리기"]
   tags: ["강아지목욕", "반려견", "강아지관리"]
   sources: [{title: "ASPCA 강아지 미용 안내", url: "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips", quotes: ["give your pet a good brushing to remove all dead hair and mats", "three to four inches of lukewarm water", "working from head to tail", "Using a shampoo formulated for pets is best"]}]
+- id: dog_nailtrim
+  verified_on: "2026-12-28"
+  icons: [dog, scissors, hand]
+  title: "바닥에서 톡톡 소리가 나면 발톱 깎을 때"
+  hook: "걸을 때마다\n톡톡 소리가 난다면"
+  sub: "강아지 발톱, 조금씩 자주"
+  intro: "마루를 걷는 강아지 발에서 톡톡 소리가 나나요?"
+  why: "발톱이 바닥에 부딪히거나 걸리면 다듬을 때입니다. 산책을 적게 하는 강아지는 더 자주 필요합니다."
+  points:
+    - {h: "발 만지기부터", t: "1~2주 동안 날마다 발을 주물러 익숙하게 합니다."}
+    - {h: "끝만 아주 조금", t: "위에서 아래로 살짝 비스듬히 자릅니다."}
+    - {h: "동그라미가 보이면 멈춤", t: "혈관이 가깝다는 표시입니다."}
+    - {h: "피가 나면 옥수수 전분", t: "지혈 가루나 전분을 눌러 발라 줍니다."}
+  caution: ["검은 발톱은 혈관이 잘 안 보여 더 조금씩 자릅니다", "몇 분이 지나도 피가 멎지 않으면 수의사에게 연락합니다", "심하게 무서워하면 억지로 하지 않고 병원이나 미용사에게 맡깁니다"]
+  action: "오늘은 깎지 말고 발가락만 하나씩 만져 주고 칭찬해 보세요."
+  summary: ["톡톡 소리가 신호", "조금씩, 원이 보이면 멈춤", "발 만지기 연습 먼저"]
+  tags: ["강아지발톱", "강아지관리", "반려견"]
+  sources: [{title: "ASPCA 강아지 미용 안내", url: "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips", quotes: ["nails are clicking or getting snagged on the floor", "Within a week or two of daily foot massage", "The circle indicates that you are nearing the quick", "apply some styptic powder or corn starch to stop the bleeding"]}]
+- id: dog_lost
+  verified_on: "2026-12-28"
+  icons: [dog, search, map]
+  title: "강아지를 잃어버렸을 때 먼저 할 일"
+  hook: "강아지가 안 보인다면\n집 안부터"
+  sub: "당황하기 전에 정해 둘 순서"
+  intro: "문이 열린 사이 강아지가 사라진 아찔한 순간, 겪어 본 적 있나요?"
+  why: "빨리 움직이고 여러 사람에게 알릴수록 다시 만날 가능성이 커집니다. 순서를 알면 덜 당황합니다."
+  points:
+    - {h: "집 안을 샅샅이", t: "침대 밑과 옷장, 큰 가구 뒤를 봅니다."}
+    - {h: "간식 통 흔들기", t: "익숙한 소리에 숨은 곳에서 나오기도 합니다."}
+    - {h: "최근 사진 들고 동네로", t: "이웃에게 창고와 차고도 부탁합니다."}
+    - {h: "보호소와 병원에 전화", t: "보호소는 날마다 다시 확인합니다."}
+  caution: ["전단은 한 가지 디자인으로 통일해야 기억에 남습니다", "이사하거나 번호를 바꿨다면 칩 등록 정보도 고칩니다", "집 안에서만 지내도 이름표를 달아 둡니다"]
+  action: "지금 얼굴과 몸 전체가 잘 나온 사진 한 장을 찍어 두세요."
+  summary: ["집 안 → 동네 → 전화", "최근 사진이 가장 중요", "칩 정보는 최신으로"]
+  tags: ["강아지실종", "반려견", "강아지안전"]
+  sources: [{title: "ASPCA 잃어버린 반려동물 찾기", url: "https://www.aspca.org/pet-care/general-pet-care/finding-lost-pet", quotes: ["under beds, in closets, dark places", "Shaking a food dish, treat jar or favorite toy", "Bring along a recent photo of your pet", "Check in with shelters daily", "microchips are only as good as the information"]}]
+- id: dog_foodguard
+  verified_on: "2026-12-28"
+  icons: [dog, utensils, triangle-alert]
+  title: "밥 먹을 때 으르렁, 그릇을 빼앗지 마세요"
+  hook: "밥그릇 옆에 가면\n으르렁거린다면"
+  sub: "버릇이 아니라 지키려는 본능"
+  intro: "밥 먹는 강아지 곁을 지나다 으르렁 소리에 놀란 적 있나요?"
+  why: "소중한 것을 지키려는 행동은 강아지에게 자연스러운 본능입니다. 혼내기보다 지킬 필요가 없게 해 줍니다."
+  points:
+    - {h: "먹을 때는 혼자 두기", t: "다른 방이나 울타리 안에서 먹입니다."}
+    - {h: "충분히 주기", t: "양이 넉넉하면 지키려는 마음이 줄어듭니다."}
+    - {h: "빼앗지 않기", t: "훔친 음식도 억지로 뺏지 않습니다."}
+    - {h: "새로 온 강아지는 손으로", t: "처음 몇 끼를 손으로 먹이면 예방에 좋습니다."}
+  caution: ["아이가 있는 집은 물릴 위험이 커 꼭 떼어 놓습니다", "물려고 하거나 문 적이 있으면 혼자 고치려 하지 않습니다", "수의사나 행동 전문가의 도움을 받습니다"]
+  action: "오늘 저녁밥은 사람이 오가지 않는 곳에 놓아 보세요."
+  summary: ["본능이지 반항이 아님", "먹을 때는 건드리지 않기", "위험하면 전문가에게"]
+  tags: ["강아지행동", "강아지으르렁", "반려견"]
+  sources: [{title: "ASPCA 음식 지키기 행동", url: "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding", quotes: ["is normal behavior for dogs", "They never attempt to take away stolen or scavenged food from their dogs", "make sure you hand feed several meals", "Children are more likely to get bitten"]}]
+- id: dog_humanmeds
+  verified_on: "2026-12-28"
+  icons: [dog, triangle-alert, hospital]
+  title: "사람 진통제, 강아지에게 주지 마세요"
+  hook: "절뚝이는 강아지에게\n사람 약을 준다면"
+  sub: "진통제가 위와 콩팥을 해칠 수 있습니다"
+  intro: "아파 보이는 강아지에게 집에 있는 진통제를 떠올린 적 있나요?"
+  why: "소염진통제는 위와 콩팥을 지키는 물질까지 막을 수 있습니다. 심하면 궤양이나 신부전으로 이어집니다."
+  points:
+    - {h: "처방받은 약만", t: "수의사가 처방하지 않은 약은 주지 않습니다."}
+    - {h: "약은 손 닿지 않는 곳에", t: "이부프로펜 한 통을 삼킨 사례도 있습니다."}
+    - {h: "토하면 의심하기", t: "입맛이 없거나 설사, 기운 없음도 신호입니다."}
+    - {h: "두 가지를 겹치지 않기", t: "소염진통제를 함께 쓰면 위험이 커집니다."}
+  caution: ["삼킨 것 같으면 증상을 기다리지 말고 병원에 전화합니다", "약 이름과 먹은 양을 알리면 도움이 됩니다", "강아지용으로 처방받은 약도 정해진 양만 줍니다"]
+  action: "가방과 식탁 위에 꺼내 둔 약이 없는지 지금 살펴보세요."
+  summary: ["사람 약 주지 않기", "약은 닫힌 서랍에", "삼켰다면 바로 병원"]
+  tags: ["강아지건강", "강아지안전", "반려견"]
+  sources: [{title: "미국 식품의약국(FDA) 반려동물 진통제", url: "https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-about-pain-relievers-pets", quotes: ["Giving an animal two NSAIDs at the same time", "in a secure location out of reach of children, dogs, cats", "Decreased activity level", "kidney failure, liver failure"]}, {title: "ASPCA 강아지 돌보기", url: "https://www.aspca.org/pet-care/dog-care/general-dog-care", quotes: ["Never give your dog medication that has not been prescribed by a veterinarian"]}]
+- id: dog_evackit
+  verified_on: "2026-12-28"
+  icons: [dog, package, clipboard-list]
+  title: "강아지 비상 가방, 무엇을 넣을까"
+  hook: "급히 집을 나설 때\n강아지 짐은요?"
+  sub: "현관 옆에 둘 가방 하나"
+  intro: "불이나 물난리로 급히 나가야 한다면 강아지 짐은 준비됐나요?"
+  why: "하루면 돌아올 것 같아도 몇 주가 걸릴 수 있습니다. 미리 싸 둔 가방이 시간을 벌어 줍니다."
+  points:
+    - {h: "사료 7~10일분", t: "두 달마다 새것으로 바꿉니다."}
+    - {h: "물 7일분과 그릇", t: "서늘하고 마른 곳에 둡니다."}
+    - {h: "약과 진료 기록", t: "먹는 약은 2주분을 방수 통에 넣습니다."}
+    - {h: "여분 목줄과 최근 사진", t: "떨어졌을 때 찾는 데 씁니다."}
+  caution: ["모든 대피소가 강아지를 받지는 않으니 갈 곳을 미리 정합니다", "가방은 나가는 문 가까이에 둡니다", "이동장에도 이름과 연락처를 적어 둡니다"]
+  action: "안 쓰는 가방 하나에 목줄과 사료 한 봉지부터 넣어 두세요."
+  summary: ["사료·물 일주일분 이상", "약과 기록은 방수 통에", "문 가까이에 두기"]
+  tags: ["재난대비", "반려견", "강아지안전"]
+  sources: [{title: "ASPCA 재난 대비", url: "https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness", quotes: ["worth of canned (pop-top) or dry food", "two-week supply of any medicine your pet requires", "Extra collar or harness as well as an extra leash", "leashes as close to an exit as possible", "not all shelters accept pets"]}]
+- id: dog_mealcount
+  verified_on: "2026-12-28"
+  icons: [dog, clock, utensils]
+  title: "강아지 밥, 하루 몇 번이 맞을까"
+  hook: "강아지 밥,\n하루에 몇 번 주나요?"
+  sub: "나이에 따라 달라지는 횟수"
+  intro: "어릴 때 주던 횟수 그대로 다 큰 강아지에게 밥을 주고 있나요?"
+  why: "어린 강아지는 자주 나눠 먹고, 자라면서 횟수를 줄입니다. 기준은 태어난 뒤 지난 달수입니다."
+  points:
+    - {h: "8~12주는 네 번", t: "조금씩 자주 먹입니다."}
+    - {h: "3~6개월은 세 번", t: "아침, 점심, 저녁으로 나눕니다."}
+    - {h: "6개월~1년은 두 번", t: "아침과 저녁에 줍니다."}
+    - {h: "첫돌 뒤에는 한 번도 충분", t: "큰 강아지는 두 번으로 나누는 편이 낫습니다."}
+  caution: ["간식이나 채소는 하루 먹는 양의 10%를 넘기지 않습니다", "사람 음식은 편식과 비만으로 이어질 수 있습니다", "병이 있거나 살을 빼는 중이면 수의사와 정합니다"]
+  action: "우리 강아지의 달수와 지금 주는 횟수를 비교해 보세요."
+  summary: ["4번 → 3번 → 2번", "첫돌 뒤 한두 번", "간식은 10%까지"]
+  tags: ["강아지사료", "강아지키우기", "반려견"]
+  sources: [{title: "ASPCA 강아지 돌보기", url: "https://www.aspca.org/pet-care/dog-care/general-dog-care", quotes: ["Puppies eight to 12 weeks old need four meals a day", "Feed puppies three to six months old three meals a day", "Feed puppies six months to one year two meals a day", "should not total more than ten percent of his daily food intake"]}]
